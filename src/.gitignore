@@ -1,0 +1,10 @@
+# runtime saves (local only)
+saves/
+
+# derived from serceirozum_decomp/ by prepare_assets.py on first run
+assets/
+data/
+
+# Python
+__pycache__/
+*.pyc
