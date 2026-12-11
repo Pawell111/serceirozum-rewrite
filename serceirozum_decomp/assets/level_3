@@ -1,0 +1,27 @@
+﻿{"levelId":4,
+"bkg":"bg0",
+"end":
+{"type":4,
+"maskId":-1,
+"collect":[],
+"enable":[51]},
+"tiles":"scena_0",
+"music":"music0",
+"tileSize":{"big":58,
+"medium":43,
+"small":29,
+"vsmall":22},
+"spritesFile":"sprite_def",
+"activePlayer":1,
+"texts":[
+{"id":176,
+"text":"O, wtyczka! Włączmy ją, aby telefon znowu działał"},
+{"id":181,
+"text":"Rozum. Musimy podłączyć telefon do gniazdka, żeby zadzwonić. Powinien być gdzieś koło wyjścia"},
+{"id":182,
+"text":"Zielony przycisk opuszcza linę"},
+{"id":183,
+"text":"Pewnie ta niebieska dźwignia uruchomi platformę"},
+{"id":184,
+"text":"Chyba zacznę od zbudowania sobie piramidki z klocków"}]
+}

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:gravity="center" android:layout_gravity="center" android:background="@drawable/menu_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_gravity="center" android:id="@id/frameLayout2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginTop="10.0dp" android:layout_marginRight="20.0dp" android:layout_marginBottom="5.0dp">
+        <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/linearLayout2" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/linearLayout1" android:background="@drawable/levels_bg" android:padding="15.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="16.0dp" android:textStyle="bold" android:textColor="#ffffff" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/textView1" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp" android:text="Ranking" />
+                <ScrollView android:scrollbarStyle="insideInset" android:layout_gravity="center" android:id="@id/scrollView1" android:background="#7f9ac9" android:addStatesFromChildren="false" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="15.0dp" android:layout_marginRight="15.0dp" android:layout_marginBottom="20.0dp" android:layout_weight="1.0" style="@style/AlertMyDialog">
+                    <LinearLayout android:layout_gravity="center|top" android:orientation="vertical" android:id="@id/linearLayoutRanking" android:padding="15.0dp" android:layout_width="match_parent" android:layout_height="match_parent" />
+                </ScrollView>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/linearLayout3" android:layout_width="wrap_content" android:layout_height="40.0dp" />
+        </LinearLayout>
+        <Button android:layout_gravity="left|bottom" android:id="@id/buttonMenu" android:background="@drawable/android_button_menu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" />
+        <Button android:layout_gravity="right|bottom" android:id="@id/buttonPublikuj" android:background="@drawable/android_button_publikuj" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dp" />
+    </FrameLayout>
+    <com.smartadserver.android.library.SASBannerView android:id="@id/banner" android:visibility="visible" android:layout_width="match_parent" android:layout_height="53.0dp" />
+</FrameLayout>

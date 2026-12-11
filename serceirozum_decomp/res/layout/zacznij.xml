@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:gravity="center" android:layout_gravity="center" android:background="@drawable/menu_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_gravity="center" android:id="@id/frameLayout2" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="20.0dp" android:layout_marginTop="10.0dp" android:layout_marginRight="20.0dp" android:layout_marginBottom="5.0dp">
+        <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/linearLayout2" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/linearLayout1" android:background="@drawable/levels_bg" android:padding="15.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0">
+                <GridView android:gravity="center_horizontal" android:layout_gravity="center|top" android:id="@id/gridViewLevele" android:background="#7f9ac9" android:drawingCacheQuality="low" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="25.0dp" android:layout_marginTop="20.0dp" android:layout_marginRight="25.0dp" android:layout_marginBottom="35.0dp" android:listSelector="#7f9ac9" android:cacheColorHint="#7f9ac9" android:horizontalSpacing="2.0dp" android:verticalSpacing="2.0dp" android:stretchMode="spacingWidth" android:columnWidth="80.0dp" android:numColumns="auto_fit" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/linearLayout3" android:layout_width="wrap_content" android:layout_height="30.0dp" />
+        </LinearLayout>
+        <Button android:layout_gravity="bottom" android:id="@id/button_Zacznij_menu" android:background="@drawable/android_button_menu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="30.0dp" />
+        <ImageView android:id="@id/imageViewLoading" android:background="@drawable/menu_bg" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </FrameLayout>
+    <com.smartadserver.android.library.SASBannerView android:id="@id/banner" android:visibility="visible" android:layout_width="match_parent" android:layout_height="53.0dp" />
+</FrameLayout>

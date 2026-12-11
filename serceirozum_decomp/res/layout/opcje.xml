@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:layout_gravity="center" android:background="@drawable/menu_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_gravity="center" android:id="@id/frameLayout2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginTop="10.0dp" android:layout_marginRight="20.0dp" android:layout_marginBottom="5.0dp">
+        <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/linearLayout2" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/linearLayout1" android:background="@drawable/levels_bg" android:padding="15.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="16.0dp" android:textStyle="bold" android:textColor="#ffffff" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/textView1" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp" android:text="Ustawienia" />
+                <ScrollView android:scrollbarStyle="insideInset" android:layout_gravity="center" android:id="@id/scrollView1" android:background="#7f9ac9" android:addStatesFromChildren="false" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="15.0dp" android:layout_marginRight="15.0dp" android:layout_marginBottom="20.0dp" android:layout_weight="1.0" style="@style/AlertMyDialog">
+                    <LinearLayout android:orientation="vertical" android:id="@id/linearLayout4" android:background="#7f9ac9" android:layout_width="match_parent" android:layout_height="match_parent">
+                        <LinearLayout android:id="@id/linearLayout5" android:layout_width="match_parent" android:layout_height="wrap_content">
+                            <TextView android:textStyle="bold" android:textColor="#40509b" android:id="@id/textView4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Muzyka:" />
+                            <Button android:id="@id/button_music1" android:background="@drawable/n1_off" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dp" />
+                            <Button android:id="@id/button_music2" android:background="@drawable/n2_off" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                            <Button android:id="@id/button_no_music" android:background="@drawable/music_off" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" />
+                            <TextView android:textStyle="bold" android:textColor="#40509b" android:id="@id/textView5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Efekty:" />
+                            <Button android:id="@id/button_no_efects" android:background="@drawable/sfx_on" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" />
+                        </LinearLayout>
+                        <TextView android:textStyle="bold" android:textColor="#40509b" android:id="@id/textView2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:layout_marginBottom="5.0dp" android:text="Zapisywanie:" />
+                        <FrameLayout android:id="@id/frameLayout1" android:background="#ffffff" android:padding="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                            <Button android:textColor="#ffffff" android:id="@id/buttonZmienUstawieniaZapisywania" android:background="#40509b" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dp" android:text="Zmień ustawienia zapisywania " />
+                        </FrameLayout>
+                        <TextView android:textStyle="bold" android:textColor="#40509b" android:id="@id/textView3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:layout_marginBottom="5.0dp" android:text="Pomoc:" />
+                        <CheckBox android:textStyle="bold" android:textColor="#ffffff" android:id="@id/checkBoxDialogi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:button="@drawable/android_button_tak" android:text=" Dialogi" />
+                    </LinearLayout>
+                </ScrollView>
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:id="@id/linearLayout3" android:layout_width="wrap_content" android:layout_height="40.0dp" />
+        </LinearLayout>
+        <Button android:layout_gravity="left|bottom" android:id="@id/buttonMenu" android:background="@drawable/android_button_menu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="30.0dp" />
+        <Button android:layout_gravity="right|bottom" android:id="@id/buttonZapisz" android:background="@drawable/android_button_zapisz" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dp" />
+    </FrameLayout>
+</LinearLayout>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Serce i Rozum</string>
+    <string name="Message_Request_900">Wystąpił błąd zapisu, spróbuj jeszcze raz</string>
+    <string name="Message_Request_901">Wystąpił błąd, spróbuj później</string>
+    <string name="Message_Request_100">Wystąpił błąd, spróbuj później</string>
+    <string name="Message_Request_101">Wygenerowany token nie jest unikalny</string>
+    <string name="Message_Request_102">Login jest już zajęty</string>
+    <string name="Message_Request_200">Wystąpił błąd, spróbuj później</string>
+    <string name="Message_Request_201">Login jest już zajęty</string>
+    <string name="Message_Request_800">Wystąpił błąd, spróbuj później</string>
+    <string name="Message_Request_801">Wystąpił błąd, spróbuj później</string>
+    <string name="Message_Request_802">Wystąpił błąd, spróbuj później</string>
+    <string name="Message_Request_1000">Wystąpił błąd, spróbuj później</string>
+    <string name="Message_Request_400">Wystąpił błąd, spróbuj później</string>
+    <string name="Message_Request_401">Wystąpił błąd, spróbuj później</string>
+    <string name="Message_Request_402">Wysłany wynik nie jest lepszy od tego zapisanego w bazie</string>
+    <string name="Message_Request_403">Wystąpił błąd zapisu, spróbuj później</string>
+    <string name="Message_Request_404">Wystąpił błąd, spróbuj później</string>
+    <string name="Message_Request_405">Wystąpił błąd, spróbuj później</string>
+    <string name="Message_Request_407">Wystąpił błąd, spróbuj później</string>
+    <string name="Message_Request_500">Wystąpił błąd, spróbuj później</string>
+    <string name="Message_Request_501">Wystąpił błąd, spróbuj później</string>
+    <string name="Message_Request_502">Wystąpił błąd, spróbuj później</string>
+    <string name="Message_Request_600">Nieprawidłowy kod, spróbuj ponownie</string>
+    <string name="Message_Request_601">Wystąpił błąd, spróbuj później</string>
+    <string name="Message_Request_602">Wystąpił błąd, spróbuj później</string>
+    <string name="Message_Request_700">Podane potwierdzenie nie jest poprawne</string>
+    <string name="Message_Request_701">Podane potwierdzenie nie jest poprawne</string>
+    <string name="Message_Request_702">Wystąpił błąd, spróbuj później</string>
+    <string name="Message_Wait">Proszę czekać</string>
+    <string name="Message_Request_NotCode">Wystąpił błąd, spróbuj później</string>
+    <string name="Message_Request_ConnectionError">Wystąpił błąd, spróbuj później</string>
+    <string name="Message_Request_NotFoundHostError">Wystąpił błąd, spróbuj później</string>
+    <string name="Message_Request_ParsingJSonError">Wystąpił błąd, spróbuj później</string>
+    <string name="Message_Request_SecurityError">Wystąpił błąd, spróbuj później</string>
+    <string name="Message_Request_SerwerError">Wystąpił błąd połączenia z serwerem</string>
+    <string name="Message_Request_Info">, zaktualizuj aplikacje. Jeżeli błąd będzie się powtarzał skontaktuj się z administratorem.</string>
+</resources>

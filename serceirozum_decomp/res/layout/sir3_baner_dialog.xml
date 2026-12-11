@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:minWidth="400.0dp" android:minHeight="300.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageButton android:id="@id/imageView1" android:background="@drawable/sir_baner" android:layout_width="match_parent" android:layout_height="match_parent" android:onClick="openURL" />
+    <ImageButton android:background="@drawable/exit2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="13.0dp" android:layout_alignParentTop="true" android:layout_alignParentRight="true" android:onClick="closeDialog" />
+</RelativeLayout>

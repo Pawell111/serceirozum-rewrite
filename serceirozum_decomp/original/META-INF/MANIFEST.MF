@@ -1,0 +1,1632 @@
+Manifest-Version: 1.0
+Created-By: 1.0 (Android)
+
+Name: res/drawable-nodpi-v4/osiem.png
+SHA1-Digest: BbkHT43nQS4Q1W6Gwy0meeWW0d4=
+
+Name: res/drawable-hdpi-v4/kup.png
+SHA1-Digest: AEtCwfBVoRqgXpfyjE75xJhscpk=
+
+Name: res/drawable-ldpi-v4/menu_s.png
+SHA1-Digest: p3BzgagQncC2nQ4AxTNd5D0VQPs=
+
+Name: res/drawable-nodpi-v4/serce_r_skok.png
+SHA1-Digest: EgtKEAKn5wwy0Fp3VQ4XdLFgUIE=
+
+Name: res/drawable-nodpi-v4/swiatlo_zielone.png
+SHA1-Digest: PVt+SymtMrPNzKV+uevQOsPCa8E=
+
+Name: res/drawable-mdpi-v4/ranking_s.png
+SHA1-Digest: 7/Dd0ud5NMIv+AdfvPBatJicfZY=
+
+Name: res/drawable-ldpi-v4/pobierz_ranking_s.png
+SHA1-Digest: dpHGi9dkwctjOAG3xy/IVw87xHg=
+
+Name: res/drawable-mdpi-v4/nie_ico.png
+SHA1-Digest: /om/JoAq3afrVGJwVZbojJsxXGI=
+
+Name: res/drawable-ldpi-v4/zapisz.png
+SHA1-Digest: vMaBwRtBEBytuTEAROpRPTwU5ro=
+
+Name: res/drawable/close.png
+SHA1-Digest: Nwlm5aDJGXbo6eG5hVvbrq4/cVk=
+
+Name: res/drawable-nodpi-v4/gabka.png
+SHA1-Digest: TvQ7133d/JE+tDkh2cY5srGi2Eo=
+
+Name: res/drawable-nodpi-v4/alternator.png
+SHA1-Digest: 1oxv7cVQzWtw020IZ6SaAMXEyjw=
+
+Name: res/drawable-hdpi-v4/nick_bg.png
+SHA1-Digest: de60meT0ug0buwHHwb7gumylExw=
+
+Name: res/drawable-mdpi-v4/serce_glowa.png
+SHA1-Digest: o7ZljDpyDWfeNQvcdjn5b9UOtvY=
+
+Name: res/drawable-ldpi-v4/nie_ico.png
+SHA1-Digest: meqday7C4T+xKxb96MbHEM5Phxo=
+
+Name: res/drawable-nodpi-v4/kraty_male.png
+SHA1-Digest: M14ei8UADWE+Aoe/ApwF7uCGpCw=
+
+Name: res/drawable-nodpi-v4/ptak_rzut.png
+SHA1-Digest: Lfw9P8K0Sb5BWE7dbQqJ+jCRfjY=
+
+Name: res/raw/wyciagniecie_tarczy.wav
+SHA1-Digest: Qk4naFgpsPaRtRInE+Ddd2j6cSs=
+
+Name: assets/map3.MAP
+SHA1-Digest: aDNH22a2NuIETeaUGZsYEfuVvcs=
+
+Name: res/raw/mpk_rozum_3.wav
+SHA1-Digest: PSxh61Nt+L4hRHD5OStPDP7G7eA=
+
+Name: res/raw/o_rozum_1.wav
+SHA1-Digest: mY9Smm6cC3Q/R2tvZLnFWsifjZI=
+
+Name: resources.arsc
+SHA1-Digest: Jp0Htr6bs4bSCXk+vVu+23WKzCg=
+
+Name: res/drawable-ldpi-v4/publikuj_s.png
+SHA1-Digest: AP7yoGdeqsEkJnTeDUCC+X9Vx44=
+
+Name: res/raw/skok.wav
+SHA1-Digest: 2SKtr6kcpIqPzdxEcHe2tGwnUsA=
+
+Name: res/drawable-ldpi-v4/fb_s.png
+SHA1-Digest: Yl3ModYyeCGaY5lutPK0G8Hft28=
+
+Name: res/drawable-nodpi-v4/jeden.png
+SHA1-Digest: HUM3RLUKImpLnh1y1/Li6HfVI/0=
+
+Name: res/drawable-mdpi-v4/zagraj_s.png
+SHA1-Digest: gtsRyXYsi0Je9VTkyLfwhVfrOmg=
+
+Name: res/drawable-mdpi-v4/menu_zagraj.png
+SHA1-Digest: 97F48DngbH1BGlGCzkRPViZTqpg=
+
+Name: res/drawable-ldpi-v4/music_on.png
+SHA1-Digest: 7vgOKabCX/S25TigGaEQOBp5YVM=
+
+Name: res/drawable-mdpi-v4/music_off.png
+SHA1-Digest: z5/PPqXJjY+BmbttQQ/34QqFFg8=
+
+Name: res/drawable-mdpi-v4/nick_bg.png
+SHA1-Digest: 5NP/Auu3I4a1vdoEh7nNYOGMR3E=
+
+Name: res/drawable-nodpi-v4/wykalaczka_poziom.png
+SHA1-Digest: KRCwY5tYtGJKa/rc8Hk+bxdRxEM=
+
+Name: res/drawable-nodpi-v4/mlotek.png
+SHA1-Digest: vr86cLqN14pEEFDu2ttI+1FKCjs=
+
+Name: res/drawable-ldpi-v4/heros.png
+SHA1-Digest: lDHOCwdMoZ2NkNCZ33934VRs4r8=
+
+Name: res/drawable-hdpi-v4/joy_s.png
+SHA1-Digest: s2inPDwmpv3uIgqmO8ftF7xh5fs=
+
+Name: res/drawable-mdpi-v4/fb_s.png
+SHA1-Digest: 6ySz3+FBtlKwji09SnF9Ufo1bv0=
+
+Name: res/raw/o_rozum_2.wav
+SHA1-Digest: 6yZ16DhGnTkABwZ+VMzwG+Ww1CQ=
+
+Name: res/drawable-hdpi-v4/pobierz_ranking.png
+SHA1-Digest: NPxCAUb8ffI8mY/potwuEFNXWt8=
+
+Name: res/drawable-nodpi-v4/pioro.png
+SHA1-Digest: iQJ6qbJHLsNTd84FM9UU4zU35Ww=
+
+Name: res/drawable-ldpi-v4/sir_baner.png
+SHA1-Digest: BNa2X6nv7iXHp/FqhR4IryaBj+0=
+
+Name: assets/map14.MAP
+SHA1-Digest: 9tAY4HG4Ucu9F/gataSU7QaCj3Q=
+
+Name: res/drawable-nodpi-v4/kluczyk_czerwony_mini.png
+SHA1-Digest: CW5n0ea/RQsARKX3DoBJQxjZpGM=
+
+Name: res/drawable-nodpi-v4/gwiazda.png
+SHA1-Digest: 5xzn1KOApdW78vytsSC7jUOaxkQ=
+
+Name: res/layout/my_dialog.xml
+SHA1-Digest: 2werbIAZ98ZjI8LIoOuB4udD+k8=
+
+Name: res/drawable-ldpi-v4/dalej_s.png
+SHA1-Digest: 82Yw7XIZ29rvjO1e7uj/bIIKAw8=
+
+Name: res/drawable-mdpi-v4/strzal_s.png
+SHA1-Digest: I9sxAKIy7YuoILsIu05uhSxGfg4=
+
+Name: res/drawable-nodpi-v4/bg_wal.png
+SHA1-Digest: LVVG8XtaFQnj7SvWJnYCfAvmkpQ=
+
+Name: res/drawable-nodpi-v4/wykalaczka_pion.png
+SHA1-Digest: jZkP/liSkmPmfeYFUoCBhsCg5Ac=
+
+Name: res/raw/s_rozum_2.wav
+SHA1-Digest: GM9RIPOmFC8AEA5mOQTZqeJwjA0=
+
+Name: res/drawable-hdpi-v4/rozum_glowa_aktywne.png
+SHA1-Digest: DP76HzVYcMFYdIQ3TpTpAnvXTK8=
+
+Name: res/drawable-hdpi-v4/menu_zagraj_s.png
+SHA1-Digest: JLL9NvSNTCH7v1zA//792CJVYHI=
+
+Name: res/drawable-nodpi-v4/kluczyk_zolty.png
+SHA1-Digest: LFhj3bVwXZibGNPXcDVzHepyBIk=
+
+Name: res/drawable-mdpi-v4/niedostepny_s.png
+SHA1-Digest: O2rHf0qc/yRonIfST1+CA389/zc=
+
+Name: res/drawable-nodpi-v4/pieprz.png
+SHA1-Digest: 22qGsUAX7qR/2LjtoIEyvz7fvBU=
+
+Name: res/drawable-nodpi-v4/kluczyk_czerwony.png
+SHA1-Digest: LsbWgJ7cPz2ufXZd7eqVOmT0g8E=
+
+Name: res/drawable-hdpi-v4/niedostepny_s.png
+SHA1-Digest: H+p6EoRfi8raxj42fWxIr747uA4=
+
+Name: res/drawable/android_button_opcje.xml
+SHA1-Digest: MsP8zp7uisM1g2Hbumuf3NrUjaU=
+
+Name: res/drawable-mdpi-v4/menu_zagraj_s.png
+SHA1-Digest: tF273WQzHuwFPd0ZIyLaGrcWA1g=
+
+Name: res/drawable-ldpi-v4/strzal.png
+SHA1-Digest: vfK4pIS5TKLsZKFra3gNG94VNP4=
+
+Name: res/drawable-hdpi-v4/nie_ico.png
+SHA1-Digest: 9Q6bBvtyEPmByNqkj5lQrQkcqMo=
+
+Name: res/drawable-mdpi-v4/akcja.png
+SHA1-Digest: n9Tf4O8vIYd/TXF6JYKqSaRY8OE=
+
+Name: res/drawable-nodpi-v4/scena_1.png
+SHA1-Digest: yp9OLOwTSDT+flBWjKh9xpZxAVE=
+
+Name: res/layout/opcje.xml
+SHA1-Digest: tLrczKUmDMJ2Bdk/h2cJyNuc+lA=
+
+Name: res/raw/oj_rozum_1.wav
+SHA1-Digest: l/gBDO8b/UefdoF7WbIkME76XnU=
+
+Name: res/raw/strzal_z_luku.wav
+SHA1-Digest: /cwXS4vvUn6eJRDyq7OHOrs3Y3M=
+
+Name: res/drawable-hdpi-v4/fb.png
+SHA1-Digest: IOqDdFmjQr2uI5P4cH6rQFpNrO0=
+
+Name: res/raw/melodia1.wav
+SHA1-Digest: f5goLRkH+7smpc8veYYL3QfDNY0=
+
+Name: res/drawable-hdpi-v4/tak_ico.png
+SHA1-Digest: 9pvzXcFAIwXrCUKlKrr9ZSbhkoY=
+
+Name: res/drawable-mdpi-v4/tytul.png
+SHA1-Digest: pXjxMY41cikqzlFB9WMCHyocB88=
+
+Name: res/drawable-nodpi-v4/rozum_r_nurkowanie.png
+SHA1-Digest: BotbnMUoPyoAMGvgs00rwRg47gQ=
+
+Name: res/drawable-nodpi-v4/podkowa.png
+SHA1-Digest: LgRzqjzjD8nmqQrtTADkHP/e7gY=
+
+Name: res/raw/pojawienie_sie_chmurki.wav
+SHA1-Digest: rznjTuhNoDQaEO2m+sE2fVru4QE=
+
+Name: res/drawable-nodpi-v4/gwiazda_mini.png
+SHA1-Digest: vjcDjyAJ0eInwTxGb8NzqnPkLwc=
+
+Name: res/drawable-hdpi-v4/ranking_s.png
+SHA1-Digest: tkKeYZAxUPTM0VEwA0VziNY5zW0=
+
+Name: res/raw/obsluga_komputera.wav
+SHA1-Digest: EG2qRJJL7v06Aa1cdjAA9zvUxxc=
+
+Name: res/drawable-ldpi-v4/joy_bg.png
+SHA1-Digest: rqtl4tlB72P8CfVuirYhtHlFR9c=
+
+Name: res/drawable-ldpi-v4/sms_bg.png
+SHA1-Digest: FPRm93LrBVmfYKQ4/OYnQBoePww=
+
+Name: res/drawable-hdpi-v4/o_grze.png
+SHA1-Digest: mC6xHGDpuTiEZuKIHizsU7/hPKs=
+
+Name: res/drawable-mdpi-v4/dalej.png
+SHA1-Digest: daGpMnM8AV9GzrGP8BjazcpNJLw=
+
+Name: res/drawable-hdpi-v4/menu.png
+SHA1-Digest: CSM3n+2JmNbfs1aur8QFUczru04=
+
+Name: res/drawable-hdpi-v4/time_bg.png
+SHA1-Digest: jpQpGVV0fDB6twnNmFwjGM7hYFM=
+
+Name: res/drawable-nodpi-v4/platforma_poziom.png
+SHA1-Digest: ObRNIp1EwrYOxzAf3ACUyasH1lw=
+
+Name: res/raw/ssw_serce_3.wav
+SHA1-Digest: m3BVj7yEaZPFkO5xRap8cPZzjOc=
+
+Name: assets/level_9
+SHA1-Digest: GJMmEsdk+EWk/EKZP+5bqV+mv54=
+
+Name: res/drawable-hdpi-v4/music_off.png
+SHA1-Digest: 9pXhmrWWbsJISHVjW+56eXk4VOM=
+
+Name: res/drawable-nodpi-v4/maskotka_serce.png
+SHA1-Digest: LEVb1zwIpV5AUP+XbMyXTosgmOg=
+
+Name: assets/level_7
+SHA1-Digest: zR4M2X+zWlMkfFhkfMB7+u4t+oQ=
+
+Name: assets/level_8
+SHA1-Digest: q9AwKJ+ek4q6UwB60DkOTqOEuE8=
+
+Name: res/drawable-ldpi-v4/sfx_on.png
+SHA1-Digest: P3bcNU+K985AzGQOntbi6iMX6uo=
+
+Name: res/drawable-nodpi-v4/swiatlo_czerwone.png
+SHA1-Digest: lDCqiOKMYAKOWpvp015UFQL6cDY=
+
+Name: res/drawable-hdpi-v4/sir_baner.png
+SHA1-Digest: BNa2X6nv7iXHp/FqhR4IryaBj+0=
+
+Name: res/drawable-ldpi-v4/tak_ico.png
+SHA1-Digest: mjylrvJlN2aLQUNA9pxQzu84oQI=
+
+Name: org/apache/http/version.properties
+SHA1-Digest: KoM6dSDsBi01p6iT6Jjx4y4biC8=
+
+Name: res/drawable-nodpi-v4/pioro_mini.png
+SHA1-Digest: 2abENzp+oYPlExg18ZmiExnd3+M=
+
+Name: res/drawable-ldpi-v4/time_bg.png
+SHA1-Digest: uB/BSxql8Sy2bbvxOHDhGiFMZow=
+
+Name: res/drawable-nodpi-v4/klodka_niebieska.png
+SHA1-Digest: Q7WbAEJOQd5ott8LUB3jOKUo9KY=
+
+Name: res/drawable-ldpi-v4/n2_on.png
+SHA1-Digest: FBofYkpzyTvNsdyQ9lT+D+TA1+g=
+
+Name: res/drawable-ldpi-v4/nick_bg.png
+SHA1-Digest: sJ8E+DKbqVdd60POgiG+XE4FvK8=
+
+Name: assets/levels
+SHA1-Digest: JeMqQrzA0tEimzY+j3/rDWAcNlk=
+
+Name: assets/level_1
+SHA1-Digest: qVrVjaALWYUp9YfLO4/Rq5l6fko=
+
+Name: res/drawable-mdpi-v4/nieopublikowany.png
+SHA1-Digest: jOCuYCmV1MJ+vIT//RuUnS5nFOo=
+
+Name: res/drawable-nodpi-v4/komputerek.png
+SHA1-Digest: IJKuMLqkmLS3wNdvM4RPQM5c1zE=
+
+Name: res/drawable/android_button_tak.xml
+SHA1-Digest: iuV70821O+rCcSB0fDu03hWThA4=
+
+Name: assets/level_2
+SHA1-Digest: wU+4lOcf8YM+IoVG7DVV5RnAyfs=
+
+Name: res/layout/sir3_baner_dialog.xml
+SHA1-Digest: XrNz0qEAkDcUFp4dpcL/YQEd9F8=
+
+Name: res/drawable-mdpi-v4/dalej_s.png
+SHA1-Digest: 6RVIwcNLuEmUjHtwFrmnAUg2v5g=
+
+Name: assets/level_0
+SHA1-Digest: g/HtbM1wBtzNFNKGxTAXkPXyprQ=
+
+Name: assets/level_5
+SHA1-Digest: mrlgxpOfrgntF/2H/6DavbOhgTo=
+
+Name: res/drawable-ldpi-v4/facebook_icon.png
+SHA1-Digest: lPHIYoqZ+2OpY0LPumyDkUdNdoc=
+
+Name: assets/level_6
+SHA1-Digest: YMbafdHsmc1ycizb55/t/6Emwnw=
+
+Name: assets/level_3
+SHA1-Digest: YBEsgpkMrrc1qgQf9Uu4zQ6Lcu4=
+
+Name: res/raw/guzik_przelacznik.wav
+SHA1-Digest: 9onZHdOP0HcVh3hijb3mXzLDcPw=
+
+Name: assets/level_4
+SHA1-Digest: j3huFPan3OpVrk6ZpOXjCG2c1J0=
+
+Name: res/drawable-hdpi-v4/pobierz_ranking_s.png
+SHA1-Digest: 6mEC/8Mgrg6VGmuG2cEupMIA9lY=
+
+Name: res/drawable-nodpi-v4/serce_unik_r.png
+SHA1-Digest: JU7WRctkBOc+P/b94XFmsXQ9sqA=
+
+Name: res/drawable-nodpi-v4/platforma_poziom_up.png
+SHA1-Digest: C+cvOfWmleWAdZrZkaxuC2/g11o=
+
+Name: res/drawable-ldpi-v4/menu.png
+SHA1-Digest: JRlYSG9iiOSTKc57h1vb9mqD+pQ=
+
+Name: res/drawable-nodpi-v4/kluczyk_zielony.png
+SHA1-Digest: 2xCbGn8Jc0Pp8WpI9PWPP3Ow4PA=
+
+Name: res/raw/o_rozum_3.wav
+SHA1-Digest: ZtOwZKXZO4kB2UT9VlKtwSzk0RA=
+
+Name: res/raw/uderzenie_jajka.wav
+SHA1-Digest: DAlNaAvCI6KwwTu660DzopQfmQs=
+
+Name: res/drawable/android_gamedialog_shape.xml
+SHA1-Digest: OofBkwDYg+DpLRjTexh5J1brxcs=
+
+Name: res/raw/melodia2.wav
+SHA1-Digest: GMFzStPQlmKfGiiD1P1xLkbnsdA=
+
+Name: org/apache/http/entity/mime/version.properties
+SHA1-Digest: LJSvL5Py/9KY9MfcOQx4x+xK78E=
+
+Name: assets/map15.MAP
+SHA1-Digest: 6nnqRttyMgBTgnKhzL/lhhpJ7ws=
+
+Name: res/drawable-nodpi-v4/scena_2.png
+SHA1-Digest: /j8LywR33g37dU5Vm1GxyTHwrA8=
+
+Name: res/drawable-nodpi-v4/laptop.png
+SHA1-Digest: 1sYqlQFYL+1os7SBwADcgssiHpc=
+
+Name: res/drawable-nodpi-v4/rozum_chodzenie_l.png
+SHA1-Digest: zhh4XYVUxG8mgmzMsSyjZu7AFAE=
+
+Name: res/raw/s_rozum_3.wav
+SHA1-Digest: xgcqdH4ce0FOjsYztFDDj6VoSIo=
+
+Name: res/drawable-nodpi-v4/list_mini.png
+SHA1-Digest: YjChYDY3LQeNeVxXFBZWM98w+Uc=
+
+Name: res/drawable-mdpi-v4/n1_on.png
+SHA1-Digest: 8EhdVRquz0MVuW56KuMNaYWZNlQ=
+
+Name: res/drawable-nodpi-v4/antena.png
+SHA1-Digest: juqvmMthGrtpggN0grjSU4z0KJk=
+
+Name: res/drawable-ldpi-v4/zmien_melodie.png
+SHA1-Digest: mSI9YIgPxXtbGzsl5pgRyLWkFW0=
+
+Name: res/raw/st_serce_3.wav
+SHA1-Digest: bLb7/N/SUThjvriC4TvhdK0orVk=
+
+Name: res/drawable-hdpi-v4/sfx_on.png
+SHA1-Digest: Znc4PsSoIodwSsVdjAHWk4J3K1Y=
+
+Name: res/drawable-nodpi-v4/rozum_chodzenie_r.png
+SHA1-Digest: uxMaNZpF6UuhakVtwzepWJlrK1Q=
+
+Name: res/drawable-nodpi-v4/trampolina.png
+SHA1-Digest: XE6td2u8DnwbXRsgDfxKPZ8v8ho=
+
+Name: res/drawable-mdpi-v4/menu.png
+SHA1-Digest: h8cHWo5Mbix/bQ5fFa9oWX8OjFE=
+
+Name: res/drawable-ldpi-v4/tarcza.png
+SHA1-Digest: sU6kvg/lgvr6egTM5qMkwfIU64M=
+
+Name: res/drawable-nodpi-v4/maskotka_rozum_mini.png
+SHA1-Digest: We1P7dzWv632bkih+RKLEcMqZqo=
+
+Name: res/drawable-ldpi-v4/rozum_glowa.png
+SHA1-Digest: o8aBwjuVEMMBuqI6Oi4lwguyJ8A=
+
+Name: res/drawable/android_button_level.xml
+SHA1-Digest: lLSESBR/dDhFqJSEKReyy3ehLgk=
+
+Name: res/drawable-hdpi-v4/jeszcze_raz_s.png
+SHA1-Digest: Y07u0xasb0H1xXMvIO7yaxgqMlw=
+
+Name: res/raw/ssp_rozum_1.wav
+SHA1-Digest: Yx5cLaptCdtITDjaU94vXiYKuoY=
+
+Name: res/drawable-nodpi-v4/scena_0.png
+SHA1-Digest: h7HOdLNr2/ea2qR5Y4yde64e82w=
+
+Name: res/drawable-nodpi-v4/czajnik_right.png
+SHA1-Digest: ZWOViT2roShsfbxa0fOaRwiYlR4=
+
+Name: res/drawable-nodpi-v4/kluczyk_zielony_mini.png
+SHA1-Digest: 0BRbYKN+BFo+Sb1KwZ+AHv9V9LY=
+
+Name: res/drawable-mdpi-v4/o_grze_s.png
+SHA1-Digest: CWSMXt2kVOHSHNTqYBc1FsIREQ0=
+
+Name: res/drawable-ldpi-v4/menu_zagraj_s.png
+SHA1-Digest: dl/t5Jf76mLcPcNpAIVin+xogw8=
+
+Name: res/drawable/android_button_level_server.xml
+SHA1-Digest: uUKZXXaYZmFUcGv8JR5S1rmpG68=
+
+Name: res/drawable-ldpi-v4/n1_off.png
+SHA1-Digest: f15MUrDoAh6zJAGH7Tfg+TsK+BU=
+
+Name: res/drawable-hdpi-v4/joy.png
+SHA1-Digest: 33W+/J2+eoHReGroF1rcyzz0bfA=
+
+Name: res/drawable-nodpi-v4/klocek_sredni.png
+SHA1-Digest: xVD7gezho8lQxsW8nck3UjgDuXU=
+
+Name: res/drawable-nodpi-v4/zero.png
+SHA1-Digest: 89i/FWHqD8SSWBvsA/b+7H1zuvA=
+
+Name: res/drawable-hdpi-v4/zmien_melodie.png
+SHA1-Digest: Hld6fSVKdlNLYZsVKS9Tmla/GPA=
+
+Name: res/drawable-hdpi-v4/heros.png
+SHA1-Digest: Bs2hBVffVfORLpSVfoen/ZjLyAg=
+
+Name: res/drawable-mdpi-v4/joy.png
+SHA1-Digest: MePOr3rO+dgtkwz143JFEvKFUnE=
+
+Name: res/drawable-mdpi-v4/o_grze.png
+SHA1-Digest: G7cmNhBjbi9ah1dxSteDWXUtm8o=
+
+Name: res/drawable-hdpi-v4/serce_glowa_aktywne.png
+SHA1-Digest: 9uWwxqs9KvqXLijxWjOjYhu8+vk=
+
+Name: res/drawable-nodpi-v4/osiem_mini.png
+SHA1-Digest: jEIICrK1nJhVsXGemIGKZpxi9bE=
+
+Name: res/drawable-nodpi-v4/serce_stanie_mrugniecie.png
+SHA1-Digest: XWR7BTCiiRYyyPeqqRFaYSnm2nw=
+
+Name: res/drawable-hdpi-v4/jeszcze_raz.png
+SHA1-Digest: UFYSJ8xEwm/6TEZx+HhLoYiIybM=
+
+Name: res/drawable-nodpi-v4/tp_icon0.png
+SHA1-Digest: mVA6M/NKcDdCdcf42AT+M8nyJD8=
+
+Name: res/drawable-mdpi-v4/rsz_sir_baner.png
+SHA1-Digest: Jva77iqa/9iBLdhS6SD3jxMqcAY=
+
+Name: res/drawable-mdpi-v4/strzal.png
+SHA1-Digest: OA7ze702BCcMS5cUk5jU9sEdloE=
+
+Name: res/drawable-nodpi-v4/serce_czolganie_l.png
+SHA1-Digest: DO4EMSx4ZWWCmtaRHUpkBxDBjVg=
+
+Name: res/drawable-hdpi-v4/nieopublikowany_s.png
+SHA1-Digest: wUdL0yxJqAyrht+OPW/er8FHHCM=
+
+Name: res/drawable-nodpi-v4/kluczyk_niebieski_mini.png
+SHA1-Digest: b6zvMD8Dll95Lj14OcSXC9Lwg3s=
+
+Name: res/drawable-nodpi-v4/mlotek_mini.png
+SHA1-Digest: WEqaz/lhaJ7Ps9jkQVNyZRDuXHg=
+
+Name: res/drawable-nodpi-v4/pieprz_mini.png
+SHA1-Digest: SWoteviZvJE8mV1gxgN/yYCNg0Q=
+
+Name: res/raw/mpk_rozum_2.wav
+SHA1-Digest: 1sAV0HiV04iRiJ6ykCjUj+l2gSI=
+
+Name: res/raw/ssw_serce_2.wav
+SHA1-Digest: Z8TpRmmoztOybXSphlaJBHgg2k4=
+
+Name: res/drawable-ldpi-v4/joy.png
+SHA1-Digest: dQTzBQo1+6vSjdprH9tEnuh+NcI=
+
+Name: res/drawable-ldpi-v4/laduj.png
+SHA1-Digest: 54Drpp5NTJsmFM1KKEpCxDDc6iU=
+
+Name: res/raw/ssp_serce_2.wav
+SHA1-Digest: pd3nv3wDiO5XebwJfiUrv6RkDzM=
+
+Name: res/raw/rp_rozum_1.wav
+SHA1-Digest: fNze7ygINQz1QkjvSI8TGdB8k5M=
+
+Name: res/drawable-ldpi-v4/publikuj.png
+SHA1-Digest: 5C3aV0ux+gnzQVl7CfKjQhANfak=
+
+Name: res/drawable-nodpi-v4/jajko.png
+SHA1-Digest: W8ekr4S6BbUJdGOZoXVr50MW3oI=
+
+Name: res/drawable-nodpi-v4/jeden_mini.png
+SHA1-Digest: cQ1FO2rHB3ltpedZ1OycrEnjuYQ=
+
+Name: res/drawable-ldpi-v4/zagraj.png
+SHA1-Digest: OAUhbUA0FooHMkOAmi+AKNlnS9Y=
+
+Name: res/drawable-hdpi-v4/waiting_ico.png
+SHA1-Digest: smRALnK2m2V2Am+nDFG9xpQSbtg=
+
+Name: res/drawable-nodpi-v4/tp_icon0_mini.png
+SHA1-Digest: f+GYDRroGUc6gYU3ArlP1Bggdt4=
+
+Name: res/drawable-hdpi-v4/n2_on.png
+SHA1-Digest: JAExEyAoQisTVk8vw9+E5F+hSxg=
+
+Name: res/drawable-hdpi-v4/menu_bg.png
+SHA1-Digest: NjUeZ8KD2bCelvovE5QY1NKZbac=
+
+Name: res/drawable-ldpi-v4/pauza.png
+SHA1-Digest: lMmftQDGde2BYUnIYySfAqXeOWU=
+
+Name: res/drawable-mdpi-v4/n1_off.png
+SHA1-Digest: DegC+0h/AG8YRAsN+/heLnhml2U=
+
+Name: res/drawable-mdpi-v4/time_bg.png
+SHA1-Digest: dRzUIpvQcoqbQB7qT1GjPh5NV3Q=
+
+Name: res/drawable-hdpi-v4/serce_glowa.png
+SHA1-Digest: 4a0sa/VoNVohV6vcGc8UgBtq2zk=
+
+Name: res/raw/rp_serce_3.wav
+SHA1-Digest: mrT6RdTZzB+/KV515swOZEMqSrM=
+
+Name: res/raw/s_serce_1.wav
+SHA1-Digest: RUam4w2XwvpRfBWjL5+cU53HSBU=
+
+Name: res/drawable-hdpi-v4/tarcza.png
+SHA1-Digest: fADpYKLrD0rL2CLusnLDm1e/4No=
+
+Name: res/drawable-nodpi-v4/bg0.png
+SHA1-Digest: PsLpD8MWmoJZpnxhaZqxc7r5JI8=
+
+Name: res/drawable-nodpi-v4/sir_baner.png
+SHA1-Digest: BNa2X6nv7iXHp/FqhR4IryaBj+0=
+
+Name: res/raw/o_serce_1.wav
+SHA1-Digest: NoyoeCyFhGZTVZS9hzvDsNBwzR8=
+
+Name: res/drawable/android_button_level_buy.xml
+SHA1-Digest: bPgDzMJ96OOyJpfgXBXSG0cuWxA=
+
+Name: assets/map9.MAP
+SHA1-Digest: REY4p9hqjWB+Gr6BYc7oWcbKrl4=
+
+Name: res/raw/menu.wav
+SHA1-Digest: FnZyFOH8ekSJYEzqsYpbw1+NAms=
+
+Name: res/raw/st_serce_2.wav
+SHA1-Digest: AXwyMMSN9chzJ5vDuHkNdUemUaY=
+
+Name: res/drawable-hdpi-v4/fb_s.png
+SHA1-Digest: 6mZsz0W9Np2JhUEcO5AIj5yDzZA=
+
+Name: res/drawable-nodpi-v4/podkowa_mini.png
+SHA1-Digest: /H2ay+CEPSUfGdmqpx2p/q230hU=
+
+Name: res/raw/ssw_rozum_1.wav
+SHA1-Digest: zp+snmMF1+zTQgkC+X0XwEE09o8=
+
+Name: res/drawable-hdpi-v4/music_on.png
+SHA1-Digest: tQTnnuY7XSCbLOB0eD26LE1zua4=
+
+Name: res/layout/game_dialog.xml
+SHA1-Digest: lkv8eyosuksCISeEkbF19pt4kug=
+
+Name: assets/map16.MAP
+SHA1-Digest: U8e3PuH1fU2ltMRqdo5rFrg140I=
+
+Name: res/drawable/android_button_zapisz.xml
+SHA1-Digest: hpvY5UTjzVzzO7AX4BND2BF54bw=
+
+Name: res/drawable-mdpi-v4/chmurka.png
+SHA1-Digest: 8IReOZtIdxrZZwV8gKZ4Uto8RJs=
+
+Name: res/drawable-mdpi-v4/menu_bg.png
+SHA1-Digest: mpt9TFzPfigcOGg42F8bUMRkSuw=
+
+Name: res/raw/oj_serce_1.wav
+SHA1-Digest: 1ihXJsCym+ew3buuyiF4yDuHOZc=
+
+Name: res/drawable-ldpi-v4/joy_s.png
+SHA1-Digest: +i2/g38WZrQsK5zNPlOXFI/Jwto=
+
+Name: res/drawable-ldpi-v4/nieopublikowany_s.png
+SHA1-Digest: P4w1Hoth6o9d7VxS4hM/jUCxhRc=
+
+Name: assets/map17.MAP
+SHA1-Digest: MZ01r9Dr3+TDwCsmosT169UnM6w=
+
+Name: res/raw/wdepniecie_w_sluz.wav
+SHA1-Digest: p3VeZP4qFfr07RtK882jjF6ttkk=
+
+Name: res/drawable-hdpi-v4/close.png
+SHA1-Digest: P3HE/cN1DH97qEFhaWUqiBLjuUY=
+
+Name: res/drawable-ldpi-v4/chmurka.png
+SHA1-Digest: ArgOj9/81KxmoGR9bfxghatYQfs=
+
+Name: res/drawable-mdpi-v4/sfx_off.png
+SHA1-Digest: Zrf8Opy63wECif7CueGvAo6t9YE=
+
+Name: res/raw/smierc.wav
+SHA1-Digest: vYd+HszmDcTlrGOj+zsNZfmo6YE=
+
+Name: res/drawable-hdpi-v4/facebook_icon.png
+SHA1-Digest: V2LEVKYg2PFb0nYYOBnKjQliS/s=
+
+Name: res/drawable-hdpi-v4/ingame_bg.png
+SHA1-Digest: TcvPPDo0nAIvZZVDQnnIAdgZAMs=
+
+Name: res/drawable-ldpi-v4/pobierz_ranking.png
+SHA1-Digest: 6ffbidKCRYLgo2K20VZLnkicO8s=
+
+Name: res/layout/ogrze.xml
+SHA1-Digest: c+XoIJirjx6hkOV99wybCrpWyDM=
+
+Name: res/drawable-ldpi-v4/ranking.png
+SHA1-Digest: NzOAQEgC82PGvLp2SMoK//G58+s=
+
+Name: res/raw/st_serce_1.wav
+SHA1-Digest: eIvAIh1IJdFDFmR+Shklq7FDuBg=
+
+Name: res/drawable-nodpi-v4/golab.png
+SHA1-Digest: ccCe3Z6NLEDfHnp+Kn10t2G0zDg=
+
+Name: res/drawable-nodpi-v4/oczy_rozgladanie.png
+SHA1-Digest: GqRhBi+wnsNXCpRsYyrrPUDp7pk=
+
+Name: res/drawable-ldpi-v4/banner.png
+SHA1-Digest: laqj8GVuWm/gwqIq6sDffiGcjNw=
+
+Name: res/drawable-nodpi-v4/maskotka_serce_mini.png
+SHA1-Digest: 6G1Hy2ZgwIppq8Z6i3uDx1URchg=
+
+Name: res/drawable-hdpi-v4/zmien_melodie_s.png
+SHA1-Digest: wERO1E9hu0NgY7Teh+7B80pXvgc=
+
+Name: res/drawable-ldpi-v4/opcje_s.png
+SHA1-Digest: hjVzbFkiYNSNOf5FO4WuaO1mpRo=
+
+Name: res/drawable-nodpi-v4/zero_mini.png
+SHA1-Digest: 5Xu+6WqYICFHxg+A5oD+kQUwOLc=
+
+Name: res/drawable/android_button_level_locked.xml
+SHA1-Digest: d/gpJ1fY5mjSDnNldD2r3ALXmr4=
+
+Name: res/drawable-ldpi-v4/jeszcze_raz_s.png
+SHA1-Digest: gOlpZeNfP04UJUjdJanCfx7k2nc=
+
+Name: res/raw/mpk_rozum_1.wav
+SHA1-Digest: wk535DYE8FwlYd22UXSL6ANy5PU=
+
+Name: res/drawable-hdpi-v4/dalej_s.png
+SHA1-Digest: swnJw9RqfGTrq0lpCDa272Rq2DY=
+
+Name: res/drawable-nodpi-v4/sejf.png
+SHA1-Digest: pUfmFGIKB1RzWjX8bjYXI/vhNTU=
+
+Name: res/drawable-ldpi-v4/tarcza_s.png
+SHA1-Digest: 52IjsJ3U3vtVNUbvkUcrM2LT4Ys=
+
+Name: res/raw/rp_serce_2.wav
+SHA1-Digest: BHxdFZw7k0gM4ozk/DS93bg/dUY=
+
+Name: res/raw/s_rozum_1.wav
+SHA1-Digest: XQp5ELoV0KYxJpHxzbRz1kA+lNQ=
+
+Name: res/raw/ssp_serce_3.wav
+SHA1-Digest: mz51HVOHHQNmyd86MmT0zx3ai/0=
+
+Name: res/drawable-nodpi-v4/piec.png
+SHA1-Digest: TC2TDmu7TSOfr+WsccbBsWlswp4=
+
+Name: res/raw/ssw_serce_1.wav
+SHA1-Digest: xex6ZLSqFzuCip5toBZlEmOPEqU=
+
+Name: res/raw/zmiana_wybranej_postaci.wav
+SHA1-Digest: J5teGjZxtK/NTXyyeWq67hJe6KA=
+
+Name: res/drawable-mdpi-v4/publikuj_s.png
+SHA1-Digest: vipL2A6CFIa1jTA3WcbyojBP8oA=
+
+Name: res/drawable-nodpi-v4/kraty.png
+SHA1-Digest: V822lDffIZCfHMeCXq+SMQ24dJM=
+
+Name: res/drawable-nodpi-v4/rozum_stanie_taniec.png
+SHA1-Digest: l6WLMeCC3wzO2v49t3Ti7iCrzfs=
+
+Name: res/drawable-hdpi-v4/akcja_s.png
+SHA1-Digest: YQ2+ENCAAuh1hMZIy0l803rIybE=
+
+Name: res/drawable-hdpi-v4/tarcza_s.png
+SHA1-Digest: Cii0icS/MRSSDYxo3K+NO1pRrto=
+
+Name: res/drawable-mdpi-v4/joy_bg.png
+SHA1-Digest: FZ5SP5AA7Pux6kubEJisMcayoxw=
+
+Name: res/drawable-ldpi-v4/top_bar.png
+SHA1-Digest: 6N92lmHb5bf3GVy7zyedRLnHJ4g=
+
+Name: res/drawable-nodpi-v4/rozum_stanie_oddech.png
+SHA1-Digest: jts8BamwweJ5HNSMOb0Lq6nQCpw=
+
+Name: res/drawable-mdpi-v4/zapisz_s.png
+SHA1-Digest: dFkhVgUHf1komNypURiUAaJXCrA=
+
+Name: res/drawable-ldpi-v4/ingame_bg.png
+SHA1-Digest: llBtUceNoU1htZH5wQSOOdqLWWs=
+
+Name: res/drawable-mdpi-v4/rozum_glowa.png
+SHA1-Digest: Rs2TzLmlosD8dMtJk+ECY86xpBs=
+
+Name: res/drawable-ldpi-v4/zmien_melodie_s.png
+SHA1-Digest: qYAyeKpJR29bS9eJ4k47RT28XlU=
+
+Name: res/raw/ssp_rozum_2.wav
+SHA1-Digest: 3V/8+Qe2sNXGzPZwh2MlQy/V2hw=
+
+Name: res/drawable-nodpi-v4/klodka_zielona.png
+SHA1-Digest: /y8HhEuZ5OHE91bxweTxxE3bPEw=
+
+Name: res/raw/s_serce_2.wav
+SHA1-Digest: lAfqjjtdCAiOPAS5oi5pJ+lESeY=
+
+Name: res/drawable-hdpi-v4/kup_s.png
+SHA1-Digest: OLngBUd9UKVkf0l3rfq8HCCUdGc=
+
+Name: res/drawable-hdpi-v4/menu_zagraj.png
+SHA1-Digest: 6H0nkMAA6s7JW/6IjOQqfZDiCFs=
+
+Name: res/drawable-hdpi-v4/sms_bg.png
+SHA1-Digest: HGgmFGgppoq4SfSuK9rKALWHZ2E=
+
+Name: res/drawable-nodpi-v4/wyrzutnia_wykalaczek_poziom.png
+SHA1-Digest: i6g50v42KGYAXNjot8IhdZ6fNBw=
+
+Name: res/drawable-nodpi-v4/p.png
+SHA1-Digest: bAcIo+2PJLe7xriawSYaFLPX/J4=
+
+Name: res/drawable-nodpi-v4/rozum_l_nurkowanie.png
+SHA1-Digest: c6whjzmK1Niyu8wSOzt+Sy7V9P8=
+
+Name: res/drawable-nodpi-v4/rozum_noszenie_l.png
+SHA1-Digest: 0kp+LhenffdgR5+cIbNf0fHJE2U=
+
+Name: res/drawable-ldpi-v4/n2_off.png
+SHA1-Digest: vO7toLFDlCW8kOgAxtpl1Xqi5I4=
+
+Name: res/drawable-nodpi-v4/bg1.png
+SHA1-Digest: HsvSUYegoPMhd9R55XR60NGur1s=
+
+Name: res/layout/kup.xml
+SHA1-Digest: rgYG50OxcSSPHKWCeB/dPfprZaI=
+
+Name: assets/sprite_def
+SHA1-Digest: wo9g7SHRRnlLJjaxggWmpnDSKK0=
+
+Name: assets/map8.MAP
+SHA1-Digest: 8X6HVp2vZO9HELx0J+YlJJcB/w4=
+
+Name: res/drawable-mdpi-v4/dostepny.png
+SHA1-Digest: /Typ7lDLgFLVHM0tXVodKblrdaU=
+
+Name: res/drawable-nodpi-v4/strzala.png
+SHA1-Digest: NjtrKtAPtc3U1dqZZ6Rnc6J4fGs=
+
+Name: res/drawable-nodpi-v4/koniczyna_mini.png
+SHA1-Digest: hZTtq1dkxTQVsaKkQIvpmkqTXYw=
+
+Name: res/raw/o_serce_2.wav
+SHA1-Digest: FfXjUbGb7/rTBIPULvWn3B+lv4w=
+
+Name: res/drawable-mdpi-v4/waiting_ico.png
+SHA1-Digest: PZIv48qRNQpXrLHQn/1PFsCbzGk=
+
+Name: res/raw/so_rozum_2.wav
+SHA1-Digest: oKYCCNFdbPcwpvcoIxn7yvKGucg=
+
+Name: res/drawable-nodpi-v4/bg2.png
+SHA1-Digest: yid5nPuomRv+TncRvP3iFucsylg=
+
+Name: res/drawable/android_button_ranking.xml
+SHA1-Digest: F+UK4oKdargbw28yomDCDu9tMCg=
+
+Name: res/raw/oj_serce_2.wav
+SHA1-Digest: TJQVNrcY5WRtanxgFpVF/CYjfgw=
+
+Name: assets/map7.MAP
+SHA1-Digest: wQjjIlqwzgDru7Rse2vBIBQYTB4=
+
+Name: res/drawable-ldpi-v4/akcja_s.png
+SHA1-Digest: NZJMzc+xMgyB9YHQjgNrjd7Wqsk=
+
+Name: res/drawable-mdpi-v4/arrow_green.png
+SHA1-Digest: yn2kXxSNjxAoSI07tItVrvII/LY=
+
+Name: res/drawable-nodpi-v4/rozum_przesuwanie_l.png
+SHA1-Digest: UDZx7TiOrDU6LFuyisE3o6zyjMQ=
+
+Name: res/raw/o_serce_3.wav
+SHA1-Digest: WUiBeUt36WXUMe/KqNg1JbBgNtA=
+
+Name: res/drawable-nodpi-v4/swiatlo_zolte.png
+SHA1-Digest: wAeuEOo1YFY1TyaxZQUfFY4LxRQ=
+
+Name: assets/map18.MAP
+SHA1-Digest: e3Wn1Yv0HLRUIPhPjNimJltD19Y=
+
+Name: res/drawable-nodpi-v4/rozum_l_skok.png
+SHA1-Digest: RnUBp3pl+7WOf5VqfxRkbbfYkL4=
+
+Name: res/drawable-mdpi-v4/tarcza_s.png
+SHA1-Digest: lIGvp1ytoDDGeVka+Q9QGSgV36Y=
+
+Name: res/drawable-hdpi-v4/chmurka.png
+SHA1-Digest: 64m8ZufrtAXQk/GFE09BzEIawGM=
+
+Name: res/raw/trampolina.wav
+SHA1-Digest: y9MsYnylaiB6mpaFI0q2yk3r/uY=
+
+Name: res/drawable-mdpi-v4/kup.png
+SHA1-Digest: Nb/7m+W0pkK1nTja70SCLMEycw8=
+
+Name: res/raw/s_serce_3.wav
+SHA1-Digest: LE5LBvTu225z9+wOAR9LzruWcCw=
+
+Name: res/drawable-ldpi-v4/close.png
+SHA1-Digest: lg0izCnB1flsd2QqLisbxkcuGyU=
+
+Name: res/drawable-nodpi-v4/banan.png
+SHA1-Digest: YeEDUG7bk69KtteeLE7BqnRhh2w=
+
+Name: res/drawable-nodpi-v4/przycisk.png
+SHA1-Digest: raxwkc5AN/VXqHIC1PoRQqySNI8=
+
+Name: res/drawable-nodpi-v4/rozum_drabina.png
+SHA1-Digest: qXDI707mQtRCT6A3Rp+Ng5+62Fs=
+
+Name: res/drawable-nodpi-v4/banan_mini.png
+SHA1-Digest: fOyHLIRSS4BBVPsRx63DREVaivs=
+
+Name: res/drawable-nodpi-v4/rozum_r_plywanie.png
+SHA1-Digest: Omr1MGy8mBJO+UtLUQ/PMw5IP9k=
+
+Name: res/raw/zebranie_elementu.wav
+SHA1-Digest: 5FMXg7vbtE7D7i2Y9GJcCohLcYA=
+
+Name: res/layout/ustawienia_zapisywania.xml
+SHA1-Digest: v/VfhwN2PbuPL2hYc//xNM4P8lU=
+
+Name: res/drawable-nodpi-v4/robot_stanie.png
+SHA1-Digest: +A9c1qxAXcg4O+4f1Ohk/WF+oao=
+
+Name: res/raw/otwieranie_kluczem.wav
+SHA1-Digest: PV01E2Z9EiuKsINYcIrMZFLIqXo=
+
+Name: res/drawable-hdpi-v4/menu_s.png
+SHA1-Digest: 4vea7vEBDrxideKjq5+NLaJ+IoY=
+
+Name: res/raw/ss_rozum_2.wav
+SHA1-Digest: ZhlTXew5k/DJJUp5nLzYZsA3i/4=
+
+Name: res/drawable-nodpi-v4/wyjscie.png
+SHA1-Digest: x900mf4keEtxJehvufHeMlSaOqk=
+
+Name: AndroidManifest.xml
+SHA1-Digest: Anl9KQb4kCdbvB2fjvT+ML6/I/c=
+
+Name: res/drawable-nodpi-v4/scena_10.png
+SHA1-Digest: qqM8uKL8jBjMiBqp91TTNSlIT9o=
+
+Name: res/drawable-hdpi-v4/niedostepny.png
+SHA1-Digest: xGMFuETXDeFvqF0xIiRg6QDGgM0=
+
+Name: res/raw/ssw_rozum_3.wav
+SHA1-Digest: 9le6POhk8MLxRg39nL8Vbz7ZHwY=
+
+Name: res/drawable-hdpi-v4/publikuj.png
+SHA1-Digest: zkokyKLfSQWewzycXvZZnGtIylw=
+
+Name: res/drawable-mdpi-v4/top_bar.png
+SHA1-Digest: cemnvzIAxWdLWikQyXyJQXmVBYo=
+
+Name: res/raw/rp_serce_1.wav
+SHA1-Digest: 4QcFK8c0538szZlMugDLymj1yrc=
+
+Name: assets/map11.MAP
+SHA1-Digest: ZIvNpVCVy24ytxu624jrWSWzPWU=
+
+Name: res/drawable-hdpi-v4/dalej.png
+SHA1-Digest: lRq1PK51V3dxWxabWnVE698C6zo=
+
+Name: res/drawable-nodpi-v4/serce_drabina.png
+SHA1-Digest: 01AiB5TJQVjAVu6eEi/xYK8TjUs=
+
+Name: res/raw/przesuwanie_robota.wav
+SHA1-Digest: eOBwl01xIQHrZQXZTl+cfWN89co=
+
+Name: res/drawable-hdpi-v4/top_bar.png
+SHA1-Digest: WZXIWMkluzu/0C2fyGD8JOaQxHw=
+
+Name: res/drawable-mdpi-v4/opcje_s.png
+SHA1-Digest: 0cSJP3Qtxk+e1LS1inVWzALiH3E=
+
+Name: res/drawable-hdpi-v4/levels_bg.png
+SHA1-Digest: 7s4r+Cbp0cvsFVwpJoU0/keY1lo=
+
+Name: res/drawable-hdpi-v4/tytul.png
+SHA1-Digest: nzDWf+thx5vr0QnpGZMtHdjHnG8=
+
+Name: res/drawable-hdpi-v4/n1_on.png
+SHA1-Digest: sqC6v4vlzPiJZUnrbleyMCdpgY4=
+
+Name: res/drawable-nodpi-v4/laptop_mini.png
+SHA1-Digest: dSefNYI0m9aeTcfpRpYK6MLJNEY=
+
+Name: res/drawable-nodpi-v4/strzalka.png
+SHA1-Digest: M2VyLW1rMng5MDcZWSnZiHoya4s=
+
+Name: res/drawable-nodpi-v4/slonik.png
+SHA1-Digest: lz2N3LO7ojCVbPDxsmvkROpvwMw=
+
+Name: res/drawable-mdpi-v4/zagraj.png
+SHA1-Digest: IWEmID81ME7Suv3Xd2M/AbrHy9Y=
+
+Name: res/drawable-nodpi-v4/rozum_stanie_machanie.png
+SHA1-Digest: eP2yzkf/kWCIe8YD5eljIK6VsYY=
+
+Name: res/drawable-hdpi-v4/akcja.png
+SHA1-Digest: Q23j2gsMsPv2H1s6nTsALDvYI8s=
+
+Name: res/drawable-nodpi-v4/tp_icon2.png
+SHA1-Digest: wb/RDBmKprlVbsCxwXv7FxbH9ak=
+
+Name: res/drawable-mdpi-v4/zapisz.png
+SHA1-Digest: edBKtSiop/b91Lf34khF7N/1w/c=
+
+Name: res/drawable-nodpi-v4/serce_luk_r.png
+SHA1-Digest: 6HUoYObq0/wtgVVUVWrXo4rKPjg=
+
+Name: res/drawable-ldpi-v4/arrow_red.png
+SHA1-Digest: exuBKqpcOsMRxvhW4SnfIEAvAJc=
+
+Name: res/drawable-nodpi-v4/plyta_mini.png
+SHA1-Digest: LYlU4jGPhIC4oPrEr+VnKArpdGA=
+
+Name: res/drawable-hdpi-v4/strzal_s.png
+SHA1-Digest: yhy5f3x28lyreRpCmFSpyjLNmPE=
+
+Name: assets/map0.MAP
+SHA1-Digest: GeRCJ4ZmZu35kpxdTjGHe5JX8rQ=
+
+Name: res/drawable-nodpi-v4/sejf_bg.png
+SHA1-Digest: e9G1olbX2imPHIbHjh4ik9Q+Py0=
+
+Name: res/drawable-nodpi-v4/serce_plywanie_l.png
+SHA1-Digest: 6PlqDRp3WRevgKsijdn79tNRHrA=
+
+Name: res/raw/wws_serce_1.wav
+SHA1-Digest: 3zW57ot0zWnCB5JlDnOEt8Qeviw=
+
+Name: res/raw/ssp_rozum_3.wav
+SHA1-Digest: pFIFwyqkg74wzSx9NroXReyYG5g=
+
+Name: res/drawable-mdpi-v4/opcje.png
+SHA1-Digest: eejCHOqEaKYAY30LMvqymbGrmU0=
+
+Name: res/drawable-ldpi-v4/niedostepny.png
+SHA1-Digest: YD5EdOv3SJhX6dkEDR5Rb4Zv+6w=
+
+Name: assets/map6.MAP
+SHA1-Digest: BSKWhGEB3q2avTiHWv4xf1682BM=
+
+Name: res/drawable-ldpi-v4/zagraj_s.png
+SHA1-Digest: 0kZYKnygvvIvJoLdpiKKhpjdn+o=
+
+Name: res/drawable-nodpi-v4/klocek_maly.png
+SHA1-Digest: ipCAViFDJFGDhnq6MPK/rfbHsLw=
+
+Name: res/drawable-nodpi-v4/bg3.png
+SHA1-Digest: /s4Lf/usJnIspgxgKaMkD9Hygl0=
+
+Name: res/drawable-nodpi-v4/klodka_czerwona.png
+SHA1-Digest: 02qg8q2vP95wD6jLvOD+VNwqJXA=
+
+Name: res/drawable-hdpi-v4/icon.png
+SHA1-Digest: JUWp/0AUI9xwPBSEavr99LZcR/o=
+
+Name: res/drawable-ldpi-v4/fb.png
+SHA1-Digest: e6UckQnZyaCRsUrXyDvHIr1SKJM=
+
+Name: res/drawable-mdpi-v4/music_on.png
+SHA1-Digest: YhgfnWqMzmlighpsz00ledWpsv8=
+
+Name: res/raw/so_serce_1.wav
+SHA1-Digest: bMkjqHJ7OvSh+4uLELUzxj3t254=
+
+Name: res/drawable-mdpi-v4/niedostepny.png
+SHA1-Digest: iFaJvJcJJQyi2AUjazX2MbpgWtc=
+
+Name: res/drawable-hdpi-v4/zagraj.png
+SHA1-Digest: 8ucIcTg/7cwzo/WMvz8a/RrlcW0=
+
+Name: res/raw/oj_serce_3.wav
+SHA1-Digest: r2u8tXLnXf83ufkpxmDs5f0Dcjo=
+
+Name: res/drawable-ldpi-v4/serce_glowa_aktywne.png
+SHA1-Digest: d0aHs4iBlufcJTwbp4ju8hUA7PU=
+
+Name: res/raw/wr_rozum_1.wav
+SHA1-Digest: Q96BBqePhZrJ8QzQUY/CsYdheRQ=
+
+Name: res/raw/ss_serce_1.wav
+SHA1-Digest: oAH16TLbOOE/6DhVyuMO3wszEho=
+
+Name: res/drawable-mdpi-v4/kup_s.png
+SHA1-Digest: YyeFU/uSrUvu4JfD67VzGxNGnMI=
+
+Name: res/drawable-mdpi-v4/n2_off.png
+SHA1-Digest: Gef7zqB/665G433gX7YkcKhqYUI=
+
+Name: res/drawable-hdpi-v4/n2_off.png
+SHA1-Digest: 88rmofj5348EbAwGGW36g9J8SUc=
+
+Name: assets/map19.MAP
+SHA1-Digest: 7CVjlCoO/5SmY3gBfZDeBVd/b1Q=
+
+Name: res/raw/nurkowanie.wav
+SHA1-Digest: DHX6Tuslp42GZyJWLnev4cF9taU=
+
+Name: res/drawable-nodpi-v4/rozum_tarcza_r.png
+SHA1-Digest: XEf+sJz8jQBvRUOqZIWqgPKCqG8=
+
+Name: res/drawable-nodpi-v4/sol.png
+SHA1-Digest: YJa+o0XLtJsrVzNbXwVAXNuWTek=
+
+Name: res/raw/wlaczenie_laptopa.wav
+SHA1-Digest: xd3dw+l2teDdyLkOfK8Ni9+gO8g=
+
+Name: res/raw/ss_rozum_3.wav
+SHA1-Digest: b0O84O6YK41oIpkI88tUrzr6sDQ=
+
+Name: res/drawable-nodpi-v4/tp_icon1_mini.png
+SHA1-Digest: +X4hql3D9B7OLOf2TwOYI21fHBQ=
+
+Name: res/drawable-nodpi-v4/serce_luk_l.png
+SHA1-Digest: +me136FvyNHzyWhYrdXcbw5NWWk=
+
+Name: res/drawable-hdpi-v4/arrow_green.png
+SHA1-Digest: +DxDPVa7RcxEhgY2JYYqtvoQlkc=
+
+Name: res/drawable-hdpi-v4/zagraj_s.png
+SHA1-Digest: 5nWNY28vCbUBAVVjluG8qwfV/lM=
+
+Name: res/raw/rp_rozum_3.wav
+SHA1-Digest: dXJmoGFN6L05qZPRlHzdoo/wug4=
+
+Name: res/drawable-ldpi-v4/sfx_off.png
+SHA1-Digest: QYrlSHtIH/mTj2Lb0uO39ndECfw=
+
+Name: res/raw/so_rozum_3.wav
+SHA1-Digest: h+UX56/GYfazO6KcMgem0F46J5A=
+
+Name: res/drawable-ldpi-v4/kup.png
+SHA1-Digest: wJq6WBZVEeDcYqS1873RvckyHho=
+
+Name: res/drawable-nodpi-v4/strzal_s.png
+SHA1-Digest: I9sxAKIy7YuoILsIu05uhSxGfg4=
+
+Name: res/raw/plywanie.wav
+SHA1-Digest: 74VoBwytkDBDSZqml6PESjZ3+gM=
+
+Name: res/drawable-nodpi-v4/serce_strzelanie_r.png
+SHA1-Digest: mp62FkXfZZLTGE+IR9tjc5T5m8A=
+
+Name: res/drawable-ldpi-v4/icon.png
+SHA1-Digest: vaYxvBGTjpuqKELaqQ7GcmYPJc4=
+
+Name: res/raw/rp_rozum_2.wav
+SHA1-Digest: GlZ6lF4eCsEkn8yzu/crcqMS1Co=
+
+Name: assets/map1.MAP
+SHA1-Digest: nqtBUSia07vqW8rHDpn3GIP/YB8=
+
+Name: res/drawable-nodpi-v4/kluczyk_zolty_mini.png
+SHA1-Digest: MrUHVhgPc47jG0cvQpXAWTSWK/E=
+
+Name: res/drawable-nodpi-v4/czajnik.png
+SHA1-Digest: nyX2Xmyk8qQoQ4/2NJEdZkHU6cI=
+
+Name: res/drawable-mdpi-v4/fb.png
+SHA1-Digest: RGdo7ccPEo/kQB/Niv36TkBRa78=
+
+Name: res/drawable-mdpi-v4/levels_bg.png
+SHA1-Digest: NTbhzm+IM+x8itmHcsxwH7w+N20=
+
+Name: res/raw/ssw_rozum_2.wav
+SHA1-Digest: weDt0Dx+OuUVSQCap4P3PgIh1LI=
+
+Name: res/drawable-hdpi-v4/rozum_glowa.png
+SHA1-Digest: J0czBxQyA3yAn2pHcZ2WsoByUe0=
+
+Name: res/drawable-nodpi-v4/tp_icon1.png
+SHA1-Digest: RjY/+plZOYvZ3pBj8sO/QlJARfY=
+
+Name: res/drawable-hdpi-v4/opcje.png
+SHA1-Digest: yoVfu/fyjc+p0yY+uNE4XXfgsmw=
+
+Name: res/drawable-ldpi-v4/rozum_glowa_aktywne.png
+SHA1-Digest: d42sc+js37vIUe0tPalEyDDGcoc=
+
+Name: res/drawable-hdpi-v4/zapisz.png
+SHA1-Digest: R8sYzzFKnOYADQs9UWZTlQotM4E=
+
+Name: res/drawable-mdpi-v4/heros.png
+SHA1-Digest: YBEXat7c8O0b2a37p2S+umR+JPA=
+
+Name: assets/map10.MAP
+SHA1-Digest: BAdPh7GLxQew9UG6h6VFigzoraU=
+
+Name: res/drawable-hdpi-v4/exit2.png
+SHA1-Digest: egiDhbrWApnwccsGnGnZdPSwO+I=
+
+Name: res/drawable-nodpi-v4/robot_chodzenie.png
+SHA1-Digest: Zy+ch+etFgmoZsyvbe2hYIaBh/c=
+
+Name: res/drawable-nodpi-v4/maskotka_rozum.png
+SHA1-Digest: P55FSLNh/HcLdnePnpU9l7Fs8sE=
+
+Name: res/drawable-nodpi-v4/rok_tlo.png
+SHA1-Digest: 5gl4yc8TFGFjICBKfNoqwWEBtIw=
+
+Name: res/drawable-mdpi-v4/joy_s.png
+SHA1-Digest: E44NDCM0X1+ntTqSqntDmV0Yj7U=
+
+Name: res/drawable-mdpi-v4/laduj.png
+SHA1-Digest: W0yrh8V42FFRyUCE58/jNkX+Buc=
+
+Name: res/layout/main.xml
+SHA1-Digest: UltH8+359rzrNk8amz2obibT0a8=
+
+Name: res/drawable-ldpi-v4/levels_bg.png
+SHA1-Digest: uNQgR+NFfpnKZJUENRZYStOS4Yc=
+
+Name: res/drawable-mdpi-v4/akcja_s.png
+SHA1-Digest: 0yHvybtcRYpMcXFloQ6Y0Skc9Lc=
+
+Name: res/drawable-hdpi-v4/sfx_off.png
+SHA1-Digest: sDJcqdtusB4bUCsKp0Z7Wf/JNpY=
+
+Name: res/drawable-nodpi-v4/platforma_pionowa.png
+SHA1-Digest: BChA2Lpyf4Xshl61FdUDRWaBhug=
+
+Name: res/drawable-hdpi-v4/pauza.png
+SHA1-Digest: DgdyAStxDOpcrkMtsTDO/f70LUw=
+
+Name: res/drawable-nodpi-v4/ptak_latanie.png
+SHA1-Digest: TMCmhTFlSCsyVPutoXhU1AhVY/I=
+
+Name: res/drawable-mdpi-v4/ranking.png
+SHA1-Digest: G4t2bhuUqa1DaV7AtiuiwMkeXoM=
+
+Name: res/raw/wws_rozum_3.wav
+SHA1-Digest: CjtR0XbsVgmFOfx/z2JHna/dDlw=
+
+Name: res/drawable-mdpi-v4/dostepny_s.png
+SHA1-Digest: W51iV4k1h2dUf62A1wNTaKN/PAE=
+
+Name: res/drawable-hdpi-v4/arrow_red.png
+SHA1-Digest: E7pHF6lBG4SWZ8z6SHq6X6f9aaY=
+
+Name: res/drawable-nodpi-v4/serce_stanie_nerwy.png
+SHA1-Digest: zjiBnChZJu/CGXQ4mIk0UHRrtus=
+
+Name: res/layout/levelgrid.xml
+SHA1-Digest: hkta2+pK1rpx2atyiIDWr2cWLSI=
+
+Name: res/raw/ssp_serce_1.wav
+SHA1-Digest: Iw+KbCTbW8PdiveX2AMIS9nnErc=
+
+Name: res/drawable-nodpi-v4/zaczepy.png
+SHA1-Digest: p4XkhEE7auPK3PtkZLOX/vHpc2k=
+
+Name: res/drawable-mdpi-v4/banner.png
+SHA1-Digest: X1jwxG6pR8T05y4Ff0fjIkWk+jE=
+
+Name: res/drawable-nodpi-v4/modem.png
+SHA1-Digest: ze0GjQZ6JKdEiyV/alV8PlDOYlc=
+
+Name: res/drawable-nodpi-v4/serce_l_skok.png
+SHA1-Digest: UMikDI5GmrncZqDRjcXv6pzsA9w=
+
+Name: res/drawable-nodpi-v4/serce_bieganie_l.png
+SHA1-Digest: pRxvMBRsfUVSKuFUwuvd/ouLk0U=
+
+Name: res/raw/wr_rozum_2.wav
+SHA1-Digest: 3zS6jVtjh23FKwe/qL4BW9WpnUg=
+
+Name: res/drawable-ldpi-v4/menu_bg.png
+SHA1-Digest: S6mYM3WskIwP7yTDohCShh1MPmA=
+
+Name: res/drawable-nodpi-v4/czajnik_up.png
+SHA1-Digest: WwcX+xXzWt/shavbS9Lw6Lhe8X0=
+
+Name: res/drawable-mdpi-v4/ingame_bg.png
+SHA1-Digest: QLqKpinMyV+5cOqhYr6KLs/Otmo=
+
+Name: res/drawable-nodpi-v4/slonik_mini.png
+SHA1-Digest: bNCNZGW25qZXyXrPMEF46gG0rcM=
+
+Name: res/raw/oj_rozum_2.wav
+SHA1-Digest: aRe1yK9Wu6bj39GSZPQB5liWrSY=
+
+Name: res/drawable-ldpi-v4/tytul.png
+SHA1-Digest: Qi58mMsJo0iaKCNcoQ6Y4k+b6mk=
+
+Name: res/raw/so_serce_2.wav
+SHA1-Digest: GeuE0YS/kprjHc+tJ/o2dTMqqCA=
+
+Name: assets/map5.MAP
+SHA1-Digest: BFk/20lzzWtleMdMrEqC1ftU0Jk=
+
+Name: res/drawable-ldpi-v4/ranking_s.png
+SHA1-Digest: Ohf6f3txGTkhbqBtBcSMN9ZN7nQ=
+
+Name: res/drawable-nodpi-v4/oczy_stanie.png
+SHA1-Digest: 0u2C829gSP1OX0qbRQK8bKFEUSY=
+
+Name: res/drawable-hdpi-v4/zapisz_s.png
+SHA1-Digest: kBVBpD0uvLPf1d+Ip09ZGbQ7VDw=
+
+Name: assets/level_19
+SHA1-Digest: TQ5nIPW+HQpQ7wwYxJwJuvWCVNw=
+
+Name: res/drawable-mdpi-v4/jeszcze_raz_s.png
+SHA1-Digest: oiO7WJmasArikvRYRFWDIUcNz7M=
+
+Name: res/drawable-nodpi-v4/rozum_r_skok.png
+SHA1-Digest: rKXGVWISzKkIxqOCXP633HecxdU=
+
+Name: res/drawable-nodpi-v4/telefon.png
+SHA1-Digest: 7mQHiGMYU6I3hIEf5AGTiIO3A0E=
+
+Name: res/drawable-ldpi-v4/dalej.png
+SHA1-Digest: RuHZbTQhAwYuhARvxOf2AgiGg0A=
+
+Name: res/drawable-ldpi-v4/waiting_ico.png
+SHA1-Digest: ooppb9sju7SEx+IFyb5vT7tOQNI=
+
+Name: res/raw/wws_rozum_2.wav
+SHA1-Digest: peC22tBWvnFoxBo+j4imgfFGZ/c=
+
+Name: res/drawable-mdpi-v4/rozum_glowa_aktywne.png
+SHA1-Digest: k5v7Re6iI36yVMSTHW3S03o0vTQ=
+
+Name: res/drawable-nodpi-v4/platforma_pionowa_up.png
+SHA1-Digest: Fee+rW2OmXeRbiGrHU/FTV6miew=
+
+Name: res/drawable/android_button_ogrze.xml
+SHA1-Digest: F3/lSEyswuDuxYmkwnZkoc2NehM=
+
+Name: res/drawable-ldpi-v4/serce_glowa.png
+SHA1-Digest: 7s9Oo7QhZhH941g9HDEw8mz/rG8=
+
+Name: res/drawable-hdpi-v4/rsz_sir_baner.png
+SHA1-Digest: Jva77iqa/9iBLdhS6SD3jxMqcAY=
+
+Name: res/drawable-mdpi-v4/zmien_melodie.png
+SHA1-Digest: 4UVjg2bmfAwdIrsVEfmv/HQzI+s=
+
+Name: res/drawable-ldpi-v4/nieopublikowany.png
+SHA1-Digest: P7ULfOBc67hkR+13AOlfyje9FYY=
+
+Name: res/drawable/android_button_zacznij.xml
+SHA1-Digest: l5KGr42tmGZEk9LzzDqQ8J1GOj0=
+
+Name: res/drawable-mdpi-v4/pobierz_ranking.png
+SHA1-Digest: O9c6gjQr39GfC2dqqz7Fdj6XDKo=
+
+Name: res/drawable-nodpi-v4/wstazka_mini.png
+SHA1-Digest: Rj2SjrYDUMphyUpxurHRmzBjgXw=
+
+Name: res/drawable-hdpi-v4/dostepny_s.png
+SHA1-Digest: 6vg+nA+8hbbNrPnDy3GTtFC8vy0=
+
+Name: res/drawable-ldpi-v4/kup_s.png
+SHA1-Digest: 86Lug5H7q3ZsZBFi6CQPdAKvt3g=
+
+Name: res/drawable-nodpi-v4/wyrzutnia_wykalaczek_pion.png
+SHA1-Digest: E9pBL1n7bCqx6E4NpI9Y/0v00Cs=
+
+Name: res/drawable-nodpi-v4/swiatlo_niebieskie.png
+SHA1-Digest: Ty57r9C0e4oEr3YWPNbbXY8Lghc=
+
+Name: assets/map12.MAP
+SHA1-Digest: SsjeqMZj5codXuj8Uc+CFHYPa8E=
+
+Name: res/drawable-ldpi-v4/niedostepny_s.png
+SHA1-Digest: fg+/+7LTOeJp17rgozjuuZZZ17Q=
+
+Name: assets/map2.MAP
+SHA1-Digest: NtRUGJmuaeJrdcoG/15bnBcszL4=
+
+Name: res/drawable-hdpi-v4/banner.png
+SHA1-Digest: 6imuFdDabv9ONIH/npmS5CoZtFE=
+
+Name: res/drawable-nodpi-v4/sluz.png
+SHA1-Digest: f3xLI+L5mXlW0PjzFkKDpSg4H7I=
+
+Name: res/drawable-hdpi-v4/opcje_s.png
+SHA1-Digest: VEtgleW5Rb6NmfmMGKQzHxVkqG0=
+
+Name: res/drawable-ldpi-v4/n1_on.png
+SHA1-Digest: t90ec4xUZ6ItBKhPgzZe0VeznRA=
+
+Name: res/drawable-mdpi-v4/tak_ico.png
+SHA1-Digest: 8lEXyibX4XS6Pn3biXKNPH/stoc=
+
+Name: res/raw/wws_serce_3.wav
+SHA1-Digest: U5s2fPerMJXfobGWIwf5Fybgipw=
+
+Name: res/layout/zacznij.xml
+SHA1-Digest: fNGdsAPsSu6y87uTIo5o3alK/Xw=
+
+Name: res/drawable-nodpi-v4/sol_mini.png
+SHA1-Digest: nKhvWTUOW8kA/10/msptNvsigS4=
+
+Name: res/drawable-nodpi-v4/serce_strzelanie_l.png
+SHA1-Digest: 0MDweZqurADtrntLgB57CJt73F8=
+
+Name: res/drawable-mdpi-v4/nieopublikowany_s.png
+SHA1-Digest: sZutjJmMfrN6edUfSE04MMaki68=
+
+Name: res/drawable/facebook_icon.png
+SHA1-Digest: 9jTbeG4b8nJZlZss16UPfagqlUs=
+
+Name: res/drawable-ldpi-v4/music_off.png
+SHA1-Digest: GjioFBJ3lK4JpdzrRAZd5GoH1t8=
+
+Name: res/drawable-nodpi-v4/gaz.png
+SHA1-Digest: xZMiAXKUsEQa9MgtcVe/N4mASrI=
+
+Name: res/drawable-nodpi-v4/rozum_noszenie_r.png
+SHA1-Digest: 9TLJGoqLk/L2IFoqmHQGwB/xHOc=
+
+Name: res/drawable-hdpi-v4/nieopublikowany.png
+SHA1-Digest: M588Di/Y1b61258SSfyztGD7rUc=
+
+Name: res/drawable-ldpi-v4/strzal_s.png
+SHA1-Digest: 0TTQV1bfnq/udf+L826xRmhYlOE=
+
+Name: res/raw/ss_serce_2.wav
+SHA1-Digest: LY6afZ9ZFQGeA+7JwVD2mXnT5x8=
+
+Name: res/drawable-hdpi-v4/joy_bg.png
+SHA1-Digest: wnNZyuAD64U/xq2AZH+s1kIN37Q=
+
+Name: res/drawable-nodpi-v4/koniczyna.png
+SHA1-Digest: m9K9Gyuw8AUP6D12D0+tnMvxH7g=
+
+Name: res/drawable-nodpi-v4/rozum_tarcza_l.png
+SHA1-Digest: u9AmjSeuiNoeY/e3ti3yx8sqnYU=
+
+Name: res/drawable-nodpi-v4/wstazka.png
+SHA1-Digest: muPuWPfWuKQ+LuKMme5prBleciU=
+
+Name: res/drawable-ldpi-v4/arrow_green.png
+SHA1-Digest: duKuR09ic09GnLbXD9R68KhdsPA=
+
+Name: res/drawable-mdpi-v4/icon.png
+SHA1-Digest: hLwjfIbVvNo9LgqsrfuS+LL5zl0=
+
+Name: res/drawable-mdpi-v4/sfx_on.png
+SHA1-Digest: iCerLMsNd0dEJAhNgQ54DnhmKyY=
+
+Name: res/drawable-ldpi-v4/jeszcze_raz.png
+SHA1-Digest: lR2+QZkaSomJczCdH4p0KtsptzI=
+
+Name: res/drawable-mdpi-v4/sms_bg.png
+SHA1-Digest: 7x+zUg+2qe6OfnDi7TpzAflG9gU=
+
+Name: res/drawable-nodpi-v4/bg10.png
+SHA1-Digest: TeguNAmOgU4e1Nv9kg2EdFaT9Ts=
+
+Name: res/raw/telefon_wybieranie_numeru.wav
+SHA1-Digest: RI53msU29lqo8qEnTT37H4bwqA8=
+
+Name: res/drawable-nodpi-v4/tp_icon2_mini.png
+SHA1-Digest: y5/Bbns3il1tnmiyho+CJQ67RiE=
+
+Name: res/drawable-nodpi-v4/serce_czolganie_r.png
+SHA1-Digest: dQbQITy7Yhq/jmV4xYCTDcUj2v8=
+
+Name: res/raw/ss_rozum_1.wav
+SHA1-Digest: 4k99YTFjF5630P64sigi7SMKtVM=
+
+Name: res/drawable-mdpi-v4/jeszcze_raz.png
+SHA1-Digest: /cK8rWdDsewth78Y5fQY5jpTXfg=
+
+Name: res/layout/ranking.xml
+SHA1-Digest: 3KxO7nHgvAQdWgw/dma2wbOUaJY=
+
+Name: res/raw/wws_rozum_1.wav
+SHA1-Digest: 5es1y7/M5ODO2XZdTVjdc5GpK+8=
+
+Name: res/drawable-mdpi-v4/arrow_red.png
+SHA1-Digest: zrxHMv94mLYAO2pgy/7nztXReYc=
+
+Name: res/drawable-mdpi-v4/publikuj.png
+SHA1-Digest: Tp11zHq7Pup3Ai+nP2uPnC/Obak=
+
+Name: res/drawable-nodpi-v4/serce_unik_l.png
+SHA1-Digest: KhvR0s8XD9ybAPzTy1e3G7puK9Y=
+
+Name: res/drawable-nodpi-v4/klocek_duzy.png
+SHA1-Digest: f70JpQSNSHl9ZpTqFSjI4sk+o34=
+
+Name: res/raw/so_rozum_1.wav
+SHA1-Digest: qRny5lHgzhOiUtD9Dl1rQE2/gIU=
+
+Name: org/apache/http/client/version.properties
+SHA1-Digest: WBdQO1MJoMvJv4vVSywLSp0kZZ4=
+
+Name: res/drawable-hdpi-v4/laduj.png
+SHA1-Digest: w/5I8mW8B6JaFJ80uP5RRL2P8Tg=
+
+Name: res/drawable-nodpi-v4/serce_plywanie_r.png
+SHA1-Digest: e515BT04ExArjWthQcf525pi7XQ=
+
+Name: res/drawable-mdpi-v4/pauza.png
+SHA1-Digest: bosuGSosEObzbhknj7NYgwsdnmU=
+
+Name: res/drawable-nodpi-v4/serce_bieganie_r.png
+SHA1-Digest: jpyi0QyBXQBickfTA1Wm6AF3jdw=
+
+Name: res/drawable/android_button_publikuj.xml
+SHA1-Digest: vlbxUD4pJKGZ/lrTv+uJQN20IBU=
+
+Name: res/drawable-nodpi-v4/klodka_zolta.png
+SHA1-Digest: DlDG/nMDPEczi1iTt3aiHYtIR9w=
+
+Name: res/layout/zapisz_wynik.xml
+SHA1-Digest: tX1ieRJHQzw3tX/YGxPSH7bm83M=
+
+Name: res/drawable-mdpi-v4/zmien_melodie_s.png
+SHA1-Digest: sZF4caXpYnNPEvUPAafeXCdyfwE=
+
+Name: assets/map4.MAP
+SHA1-Digest: R+oyvl/7uaCOjPxoU5amDFKbaKA=
+
+Name: res/drawable-ldpi-v4/o_grze_s.png
+SHA1-Digest: 8MVrM9U/wuGjH0ZN65lfA5F4vp4=
+
+Name: res/drawable-hdpi-v4/o_grze_s.png
+SHA1-Digest: 6xnnayvUmzL5Swzq/LrcRd28RUE=
+
+Name: res/drawable/android_button_menu.xml
+SHA1-Digest: JB6EVkw3waExUjWxbwMI+a/tADY=
+
+Name: res/raw/wr_rozum_3.wav
+SHA1-Digest: N+34omm6dzd2P8y1vkReqeqn3JU=
+
+Name: res/drawable-nodpi-v4/wtyczka.png
+SHA1-Digest: uZGIaKwwBALuqN7bdXttfqk95Dc=
+
+Name: res/drawable-mdpi-v4/menu_s.png
+SHA1-Digest: bd2M4/CrwGzf08TXGBzKg79dMEI=
+
+Name: res/drawable-mdpi-v4/n2_on.png
+SHA1-Digest: pNAZKNDCjIWxVrphH7p0AGSeyf0=
+
+Name: res/drawable-mdpi-v4/sir_baner.png
+SHA1-Digest: BNa2X6nv7iXHp/FqhR4IryaBj+0=
+
+Name: res/raw/oj_rozum_3.wav
+SHA1-Digest: xgA8b9CvsFZX0jnw/mjhpLelqdk=
+
+Name: res/layout/menu.xml
+SHA1-Digest: hqN/GODD3GzY33I9M+Pcf1Z2rIU=
+
+Name: res/drawable-mdpi-v4/pobierz_ranking_s.png
+SHA1-Digest: F+iQHTAhHX6xOPU0YnRlgd/PXM8=
+
+Name: res/drawable-nodpi-v4/rozum_przesuwanie_r.png
+SHA1-Digest: B5VSXR821yVA1gcWiMWB5Ssm2nI=
+
+Name: res/drawable-hdpi-v4/ranking.png
+SHA1-Digest: EznqbSZCxWWpq6SWcUDepE6tvjU=
+
+Name: res/raw/przelaczenie_dzwigni.wav
+SHA1-Digest: hWwWU2l0ycWuolzr6fcHPS8q8Q4=
+
+Name: res/drawable-ldpi-v4/dostepny_s.png
+SHA1-Digest: T4UdA2lFN0Q9UzAn36MxssWGmvA=
+
+Name: res/drawable-hdpi-v4/strzal.png
+SHA1-Digest: OFhbb3tj4QUqSEqPtvPB9rHx5Tk=
+
+Name: res/drawable-nodpi-v4/list.png
+SHA1-Digest: hBDThgHRtYMxNO+m2dNXjz6202Q=
+
+Name: res/drawable-nodpi-v4/swinka.png
+SHA1-Digest: oqaCf3QmhE5r5UEcXmq2UKo2yEg=
+
+Name: res/drawable-xhdpi-v4/close.png
+SHA1-Digest: 0IaTuYpHdwNgyn8PrCfM4P1LSUM=
+
+Name: assets/map13.MAP
+SHA1-Digest: B4HseCd0wTiAuCWdW2cN9bLOrdA=
+
+Name: res/drawable-nodpi-v4/dzwignia.png
+SHA1-Digest: EOfSjSuXPoZLvZ4U5iLLDhVp95Q=
+
+Name: res/drawable-nodpi-v4/rozum_l_plywanie.png
+SHA1-Digest: tu/Hsd/4wE8Auq4UyD8pj0LVxNs=
+
+Name: res/drawable-ldpi-v4/opcje.png
+SHA1-Digest: SsjuvKhl/vBbfit/KMzqb27xBNc=
+
+Name: res/drawable-ldpi-v4/menu_zagraj.png
+SHA1-Digest: vLl8w+cDzvIB9UQBxKeY1IZ7bbE=
+
+Name: res/drawable-hdpi-v4/publikuj_s.png
+SHA1-Digest: NN1M+R44t5KlrVLdEbKuCt+hCg0=
+
+Name: res/drawable-nodpi-v4/tv.png
+SHA1-Digest: Wk7J4SE3q0x+grc+a5MLhB0Se7Q=
+
+Name: res/drawable-nodpi-v4/slimak.png
+SHA1-Digest: +lZPHCpac+TCrXArowfRX+mH0i4=
+
+Name: res/drawable-nodpi-v4/scena_4.png
+SHA1-Digest: 0u3h2zaqtctpRVDSluR90vaB0oA=
+
+Name: res/drawable-nodpi-v4/kluczyk_niebieski.png
+SHA1-Digest: NB1OwaJ9VP70aW3RMNGe0IQQfBs=
+
+Name: res/drawable-hdpi-v4/n1_off.png
+SHA1-Digest: QbQks2KLsO2lVR0Tuj0dqrEiPvc=
+
+Name: res/drawable-ldpi-v4/akcja.png
+SHA1-Digest: mzWnErFpcPuFGVNpwxLi+1S+Hfk=
+
+Name: res/raw/so_serce_3.wav
+SHA1-Digest: 71YYcf3im4YLWVuf5hkMFS0CYeM=
+
+Name: res/raw/wws_serce_2.wav
+SHA1-Digest: Wa+caRwjakrodRuJ+H1oyJoVIGM=
+
+Name: res/drawable-mdpi-v4/tarcza.png
+SHA1-Digest: U/BX3KwGeN8G2ffylxxrHAkepvU=
+
+Name: res/drawable-ldpi-v4/o_grze.png
+SHA1-Digest: 3Ghs3MqhyVHKcrGYOIkxhgQW4nw=
+
+Name: res/drawable-ldpi-v4/zapisz_s.png
+SHA1-Digest: bq30OTJZI7ruwgCdsnfxA8GVP4g=
+
+Name: res/drawable-nodpi-v4/serce_stanie_machanie.png
+SHA1-Digest: R8Dv0AhVzWNAen1joCITCrqjXkI=
+
+Name: res/drawable-nodpi-v4/maska.png
+SHA1-Digest: pqH8ANZSWV0nWrSIhN2yFvDgOVE=
+
+Name: res/drawable-ldpi-v4/rsz_sir_baner.png
+SHA1-Digest: Jva77iqa/9iBLdhS6SD3jxMqcAY=
+
+Name: res/drawable-mdpi-v4/serce_glowa_aktywne.png
+SHA1-Digest: MiPqkVRI9f499+zPZm5na4CJF8E=
+
+Name: res/drawable-hdpi-v4/dostepny.png
+SHA1-Digest: PD4Fp+CU1Zd9hLx3MQqqPJuV1MQ=
+
+Name: res/drawable-nodpi-v4/piec_mini.png
+SHA1-Digest: E5pfB6R1AhKiManZ0zq8MauQH/E=
+
+Name: res/drawable-ldpi-v4/dostepny.png
+SHA1-Digest: mkKnlFu1Nsc8k4T2OzIqSY1UKUw=
+
+Name: res/raw/ss_serce_3.wav
+SHA1-Digest: p6oRJ+I6JxFubd0tgojdqLjWJAQ=
+
+Name: classes.dex
+SHA1-Digest: Xog54ytKe0Y1A8hx/D73skfPHss=
+
+Name: res/drawable-nodpi-v4/plyta.png
+SHA1-Digest: XZHWAhtYZPcIQXaIZglTTjxsvX0=
+

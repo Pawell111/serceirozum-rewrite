@@ -1,0 +1,21 @@
+﻿{"levelId":7,
+"bkg":"bg2",
+"end":
+{"type":2,
+"maskId":46,
+"collect":[155],
+"enable":[]},
+"tiles":"scena_2",
+"music":"music0",
+"tileSize":{"big":58,
+"medium":43,
+"small":29,
+"vsmall":22},
+"spritesFile":"sprite_def",
+"activePlayer":1,
+"texts":[
+{"id":181,
+"text":"Rozum, idą święta. Musimy znaleźć gwiazdkę i zawiesić ją na czubku choinki"},
+{"id":184,
+"text":"Trzeba się wspiąć na samą górę"}]
+}

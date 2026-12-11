@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center" android:background="#ffffff" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center" android:id="@id/imageView1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/menu_bg" />
+    <LinearLayout android:orientation="vertical" android:id="@id/linearLayout1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp">
+        <Button android:id="@id/button_ranking_menu" android:background="@drawable/android_button_ranking" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="40.0dp" />
+        <Button android:id="@id/button_Menu_ogrze" android:background="@drawable/android_button_ogrze" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="40.0dp" />
+        <Button android:id="@id/button_Menu_opcje" android:background="@drawable/android_button_opcje" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <Button android:layout_gravity="center" android:id="@id/button_Menu_zacznij" android:background="@drawable/android_button_zacznij" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</FrameLayout>

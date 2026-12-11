@@ -1,0 +1,21 @@
+﻿{"levelId":2,
+"bkg":"bg0",
+"end":
+{"type":0,
+"maskId":46,
+"collect":[],
+"enable":[]},
+"tiles":"scena_0",
+"music":"music0",
+"tileSize":{"big":58,
+"medium":43,
+"small":29,
+"vsmall":22},
+"spritesFile":"sprite_def",
+"activePlayer":1,
+"texts":[
+{"id":181,
+"text":"Biegnijmy na koniec planszy, jak najszybciej!"},
+{"id":184,
+"text":"Którą drogę lepiej wybrać? Górą na platformie czy ominąć ślimaka?"}]
+}

@@ -1,0 +1,21 @@
+﻿{"levelId":20,
+"bkg":"bg10",
+"end":
+{"type":4,
+"maskId":-1,
+"collect":[148,149,150,151],
+"enable":[53]},
+"tiles":"scena_10",
+"music":"music0",
+"tileSize":{"big":58,
+"medium":43,
+"small":29,
+"vsmall":22},
+"spritesFile":"sprite_def",
+"activePlayer":1,
+"texts":[
+{"id":184,
+"text":"Widzisz, a gdybyś miał VOD to byś potrzebował płyt"},
+{"id":181,
+"text":"Gdzieś zgubiłem płyty z fajnymi filmami, pomóż mi je znaleźć"}
+]}

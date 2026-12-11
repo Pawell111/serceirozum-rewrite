@@ -1,0 +1,21 @@
+﻿{"levelId":6,
+"bkg":"bg3",
+"end":
+{"type":2,
+"maskId":46,
+"collect":[143,144],
+"enable":[]},
+"tiles":"scena_2",
+"music":"music0",
+"tileSize":{"big":58,
+"medium":43,
+"small":29,
+"vsmall":22},
+"spritesFile":"sprite_def",
+"activePlayer":1,
+"texts":[
+{"id":181,
+"text":"Rozum. Wiesz że mamy sobowtóry? Zaraz znajdę przełącznik i włączę Ci platformę żebyś mógł przejść i to sprawdzić"},
+{"id":184,
+"text":"Sobowtóry? Chyba maskotki. Znajdźmy je zanim dojdziemy do wyjścia"}]
+}

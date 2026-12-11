@@ -1,0 +1,21 @@
+﻿{"levelId":10,
+"bkg":"bg0",
+"end":
+{"type":0,
+"maskId":46,
+"collect":[],
+"enable":[]},
+"tiles":"scena_0",
+"music":"music0",
+"tileSize":{"big":58,
+"medium":43,
+"small":29,
+"vsmall":22},
+"spritesFile":"sprite_def",
+"activePlayer":1,
+"texts":[
+{"id":184,
+"text":"Jak Serce skombinuje klucz to wkroczę do akcji"},
+{"id":181,
+"text":"Chyba czeka mnie dużo skakania"}
+]}

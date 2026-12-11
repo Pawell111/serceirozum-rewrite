@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textStyle="bold" android:textColor="#ffffff" android:id="@id/textViewValue_Dialog" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="20.0dp" android:text="zawartosc uigiuyghiuhiuui uo gyu guy gyu gy gio ouy guyo goy goyu goyu goyi gy oyu guy guy guy guy guy guy guy uy uyg" />
+    <FrameLayout android:id="@id/frameLayoutDialog" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="20.0dp">
+        <LinearLayout android:layout_gravity="center_horizontal" android:id="@id/linearLayout1" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <Button android:layout_gravity="center" android:id="@id/buttonOk_Dialog" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Button" />
+            <Button android:id="@id/buttonCancel_Dialog" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Button" />
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

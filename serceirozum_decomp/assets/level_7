@@ -1,0 +1,23 @@
+﻿{"levelId":8,
+"bkg":"bg3",
+"end":
+{"type":2,
+"maskId":46,
+"collect":[156, 157],
+"enable":[]},
+"tiles":"scena_2",
+"music":"music0",
+"tileSize":{"big":58,
+"medium":43,
+"small":29,
+"vsmall":22},
+"spritesFile":"sprite_def",
+"activePlayer":1,
+"texts":[
+{"id":181,
+"text":"Musimy znaleźć sól i pieprz, które chyba znajdują się w przeciwległych rogach planszy"},
+{"id":184,
+"text":"O! Karp wigilijny do popieprzenia!"},
+{"id":176,
+"text":"Wyłączmy robota"}]
+}

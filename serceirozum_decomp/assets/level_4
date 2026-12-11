@@ -1,0 +1,23 @@
+﻿{"levelId":5,
+"bkg":"bg1",
+"end":
+{"type":3,
+"maskId":-1,
+"collect":[],
+"enable":[50]},
+"tiles":"scena_1",
+"music":"music0",
+"tileSize":{"big":58,
+"medium":43,
+"small":29,
+"vsmall":22},
+"spritesFile":"sprite_def",
+"activePlayer":1,
+"texts":[
+{"id":181,
+"text": "Rozum. Chcę obejrzeć te nowe kanały HaDe. Pomożesz mi znaleźć telewizor?"},
+{"id":184,
+"text":"Myślę, że trzeba to przesunąć"},
+{"id":185,
+"text":"Zanurkuję po kluczyk"}]
+}

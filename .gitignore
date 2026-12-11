@@ -1,0 +1,4 @@
+*.apk
+# uncomment if you don't want heavy assets in git:
+# serceirozum_decomp/assets/
+# serceirozum_decomp/lib/
